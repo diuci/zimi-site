@@ -17,6 +17,11 @@
 @import '../../../vendor/diuci-core/styles/tokens.css';
 @import '../../../vendor/diuci-core/styles/chrome.css';
 
+.VPNav,.VPFooter{display:none!important}
+.VPContent{padding-top:0!important}
+.dc-vitepress-tool:nth-child(2){display:none}
+@media (max-width:1080px){.dc-vitepress-tool:nth-child(2){display:grid}}
+
 /* VitePress 只做覆盖适配：布局仍由 VitePress 生成，不引入 Vue SPA 外壳。 */
 :root {
   --font-serif: var(--serif);
@@ -485,9 +490,10 @@ body::after {
 /* ================================================================
    首页首屏（VitePress 内建 home 布局：hero + features）
    让内建组件吃宣纸令牌色，与主站 .hero 同一语言。 */
-.VPHome .VPHomeHero {
-  background: transparent;
-}
+.VPHome .VPHomeHero{padding:32px 0 24px;background:transparent}
+.VPHome .VPHomeActions,.VPHome .actions{margin:0}
+.VPHome .VPHomeHero .name{font-size:clamp(34px,5vw,54px)}
+.VPHome .VPFeatures .item{padding:18px}
 .VPHome .VPHomeHero .name {
   font-family: var(--font-round);
   font-weight: 400;
@@ -522,7 +528,7 @@ body::after {
 .VPHome .VPFeatures .item {
   background: var(--card-grad);
   border: 1px solid var(--line);
-  border-radius: var(--dc-radius);
+  border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
   transition: transform 0.2s, border-color 0.2s;
 }
@@ -554,11 +560,11 @@ body::after {
 /* h1 谜面标题：圆体、大字、朱砂着重 */
 .vp-doc h1 {
   font-family: var(--font-round);
-  font-size: 2.3rem;
+  font-size: 2rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   border-bottom: 2px solid var(--line);
-  padding-bottom: 18px;
+  padding-bottom: 12px;
   margin-bottom: 8px;
 }
 
@@ -567,8 +573,8 @@ body::after {
   border-left: 3px solid var(--cinnabar);
   background: var(--surface);
   border-radius: 0 8px 8px 0;
-  padding: 10px 18px;
-  margin: 0 0 24px;
+  padding: 8px 14px;
+  margin: 0 0 16px;
   font-family: var(--font-kai);
   color: var(--ink-soft);
   font-size: 0.98rem;

@@ -188,15 +188,6 @@ export default defineConfig({
 
     outline: { level: [2, 3], label: '本页目录' },
 
-    // v4 页脚单行：左「牌子 · 来源 · 许可」，右「八项乐园 + 邮箱」（与 dc-foot 单行同构）。
-    footer: {
-      message:
-        '<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 谜面来自 k12-chinese-poetry/riddles · 古典谜公有领域 · 注释 CC BY 4.0 · 代码 MIT · ' +
-        '<a href="https://k12.diuci.com/legal">版权与免责</a>',
-      copyright: sites.sites.map(site => `<a href="${site.id === 'zimi' ? '/' : site.href}">${site.label}</a>`).join(' · ') +
-        ' · <a href="https://k12.diuci.com/legal">版权与免责</a> · <a href="mailto:hi@diuci.com">hi@diuci.com</a>',
-    },
-
     lastUpdated: true,
     docFooter: { prev: '上一篇', next: '下一篇' },
   },
