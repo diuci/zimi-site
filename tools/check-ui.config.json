@@ -1,100 +1,22 @@
 {
-  "tokens": "site/.vitepress/theme/tokens.css",
-  "tokensSha256": "1dc7fa43afa870c3fde8b52f9e2b90b23d819d37dadde3dc79e1bdb6d5ae1985",
-  "css": [
-    "site/.vitepress/theme/custom.css"
+  "currentSite": "zimi",
+  "shell": "vitepress",
+  "html": ["game/index.html"],
+  "dist": "site/.vitepress/dist",
+  "publicDir": "game/public",
+  "css": ["game/src/styles/main.css", "game/src/App.vue", "site/.vitepress/theme/custom.css"],
+  "appFiles": ["game/src/App.vue", "game/src/main.js", "site/.vitepress/config.mts", "site/.vitepress/theme/index.js"],
+  "required": [
+    { "file": "game/src/App.vue", "needles": ["SiteHeader", "SiteFooter", "MobileTabBar", "每日一谜", "自由练习", "字谜工坊", "谜库"] },
+    { "file": "site/.vitepress/config.mts", "needles": ["const base = '/book/'", "transformPageData", "sitemap", "vendor/diuci-core/config/sites.json"] },
+    { "file": "site/.vitepress/theme/index.js", "needles": ["vendor/diuci-core/components/index.mjs", "currentSite: 'zimi'"] }
   ],
-  "nav": [
-    {
-      "file": "site/.vitepress/config.mts",
-      "start": "nav: [",
-      "end": "],"
-    },
-    "site/.vitepress/theme/ThemeToggle.vue",
-    "site/.vitepress/theme/MenuToggle.vue"
-  ],
-  "footer": [
-    {
-      "file": "site/.vitepress/config.mts",
-      "start": "footer: {",
-      "end": "},"
-    }
-  ],
-  "sidebar": [
-    {
-      "file": "site/.vitepress/config.mts",
-      "start": "sidebar: [",
-      "end": "\n    ],"
-    }
-  ],
-  "parkOrder": [
-    {
-      "file": "site/.vitepress/config.mts",
-      "start": "nav: [",
-      "end": "],"
-    },
-    {
-      "file": "site/.vitepress/config.mts",
-      "start": "footer: {",
-      "end": "},"
-    }
-  ],
-  "legalLinks": [
-    "/legal"
-  ],
-  "parks": [
-    "首页",
-    "学古诗",
-    "画甲骨",
-    "连词",
-    "猜谜",
-    "汉兜",
-    "月冕",
-    "大作战"
-  ],
-  "themeBtnClass": "dc-theme-btn",
-  "sidebarSelectors": [
-    ".VPSidebar",
-    ".dc-sidebar"
-  ],
-  "tabbarFiles": [
-    "core/tabbar.json"
-  ],
-  "chrome": {
-    "noBlankLinks": [
-      "game/src/components/TopNav.vue",
-      "game/src/components/SiteFooter.vue",
-      "game/src/components/TabBar.vue",
-      "game/src/App.vue"
-    ],
-    "mustContain": [
-      {
-        "file": "game/src/components/TopNav.vue",
-        "needle": [
-          "dc-nav-in",
-          "dc-brand-tx",
-          "dc-brand-s"
-        ]
-      },
-      {
-        "file": "game/src/App.vue",
-        "needle": "TabBar"
-      },
-      {
-        "file": "site/.vitepress/theme/custom.css",
-        "needle": [
-          "--vp-nav-height: 67px",
-          "font-size: 14.5px",
-          "width: 40px"
-        ]
-      }
-    ],
-    "forbid": [
-      {
-        "file": "game/src/components/TopNav.vue",
-        "needle": "width:30px",
-        "why": "印章尺寸以 core/chrome.css 为准（40px 渐变印）"
-      }
-    ]
+  "seo": {
+    "title": "猜谜 · 每日字谜、解字台与字谜工坊 | 丢词夺理",
+    "description": "猜谜乐园：每日一谜、自由练习与字谜工坊。拆一个字，懂一个字；还可浏览、搜索和打印古典字谜谜库。",
+    "canonical": "https://zimi.diuci.com/",
+    "schemaType": "Game",
+    "bodyHtml": "<main class=\"dc-page-in seo-shell\"><h1>猜谜</h1><p>拆一个字，懂一个字。每日一谜、自由练习与字谜工坊都在这里。</p><section><h2>每日一谜与自由练习</h2><p>猜谜后查看拆解，也可按难度自由选择字谜反复练习。</p></section><section><h2>字谜工坊与谜库</h2><p>亲手拼出谜底、写下谜面并生成挑战链接。<a href=\"/book/riddles/索引\">进入谜库</a>浏览、搜索和打印字谜。</p></section></main>",
+    "urls": ["https://zimi.diuci.com/", "https://zimi.diuci.com/book/", "https://zimi.diuci.com/book/riddles/索引", "https://zimi.diuci.com/book/guide", "https://zimi.diuci.com/book/print"]
   }
 }

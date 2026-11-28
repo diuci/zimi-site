@@ -29,11 +29,25 @@ jobs:
         id: head
         run: echo "msg=$(git log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
 
+      - name: 检出统一核心
+        if: "!startsWith(steps.head.outputs.msg, 'deploy:')"
+        uses: actions/checkout@v5
+        with:
+          repository: diuci/diuci-core
+          path: _diuci-core
+
+      - name: 将核心放到同步脚本约定位置
+        if: "!startsWith(steps.head.outputs.msg, 'deploy:')"
+        run: mv _diuci-core ../diuci-core
+
+      - name: 校验已提交 vendor 与锁
+        if: "!startsWith(steps.head.outputs.msg, 'deploy:')"
+        run: npm run check:core
       - name: 检出内容仓
         if: "!startsWith(steps.head.outputs.msg, 'deploy:')"
         uses: actions/checkout@v5
         with:
-          repository: diuci/chinese-character-riddle
+          repository: diuci/k12-chinese-poetry
           path: content
 
       - name: 设置 Node
@@ -124,15 +138,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # dist 与源码并存于根：源码在 tools/、site/、game/，产物在 index.html、assets/、book/…
-          cp -r site/.vitepress/dist/. .
-          # v4 删简繁（全站仅简体）：dist 已不含 /trad/ 镜像页，
-          # 但 cp 是叠加式的——旧部署提交进来的繁体产物必须显式清掉，否则永远躺在根上。
-          rm -rf trad book/trad
-          find assets -maxdepth 1 -name 'trad_*' -delete || true
-          find book/assets -maxdepth 1 -name 'trad_*' -delete || true
-          # 旧 /play/ 链接兜底：同一份游戏入口（base=/ 后 assets 走根，query 参数全兼容）
-          mkdir -p play && cp site/.vitepress/dist/index.html play/index.html
+          # 只刷新白名单生成路径，并清理旧资源与繁体残留，避免叠加式部署。
+          npm run sync:pages
+          npm run check:pages
           # 内容仓只用于构建，提交前删掉，免得混进 main 成 gitlink
           rm -rf content
           git add -A

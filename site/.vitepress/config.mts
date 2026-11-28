@@ -1,50 +1,65 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
+import sites from '../../vendor/diuci-core/config/sites.json'
+import { THEME_BOOTSTRAP } from '../../vendor/diuci-core/runtime/theme.mjs'
 
-// 字谜分站：zimi.diuci.com。内容来自 diuci/chinese-character-riddle，CI 检出后生成。
+// 字谜分站：zimi.diuci.com。内容来自 diuci/k12-chinese-poetry/riddles，CI 检出后生成。
 // 进站即玩（PLAN-全站统一-v2 §3.2）：根路径是 Vue 游戏；谜书整体住 /book/ 下。
 const base = '/book/'
+const origin = 'https://zimi.diuci.com'
 
-// 印章「猜」：本站自己的字。主站是「词」、学古诗是「诗」、连词是「连」、
-// 汉兜是「兜」、月冕是「月」、大作战是「战」，各站各一枚，一眼分得清。
+// 印章「猜」：本站自己的字。主站是「词」、学古诗是「诗」、连词是「连」、汉兜是「兜」。
 // 顶栏那枚印章由 custom.css 用圆体画；这里这份 SVG 只当 favicon 用。
 const SEAL =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8442e'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='%23f7f1e3' font-family='serif'%3E%E7%8C%9C%3C/text%3E%3C/svg%3E"
 
-// 主题色跟随 <html data-theme>：切主题时同步手机浏览器地址栏。
-// 主题存 cookie（domain=.diuci.com）：主站切暗，进来即暗（v4 跨站一致）；
-// localStorage 只读一次作老用户迁移。
-const THEME_COLOR = `(function(){var t=document.documentElement;var m=document.querySelector('meta[name="theme-color"]');function rc(n){var h=document.cookie.split(/;\\s*/).find(function(c){return c.indexOf(n+'=')===0});return h?h.slice(n.length+1):null}function wc(v){document.cookie='dc-theme='+v+';domain=.diuci.com;path=/;max-age=31536000;SameSite=Lax'}var mode=rc('dc-theme');if(mode!=='dark'&&mode!=='light'){try{mode=localStorage.getItem('dc-theme')}catch(e){}if(mode==='dark'||mode==='light'){try{wc(mode)}catch(e){}}else mode=null}if(mode!=='dark'&&mode!=='light')mode=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';t.setAttribute('data-theme',mode);t.classList.toggle('dark',mode==='dark');t.classList.toggle('light',mode==='light');var set=function(){if(m)m.setAttribute('content',t.getAttribute('data-theme')==='dark'?'#17140f':'#f4ede0')};set();if(m&&window.MutationObserver)new MutationObserver(set).observe(t,{attributes:true,attributeFilter:['data-theme']})})();`
 
 export default defineConfig({
   base,
   lang: 'zh-CN',
   title: '猜字谜',
+  appearance: false,
   titleTemplate: ':title | 猜字谜',
   description:
-    '猜字谜——按谜种 / 难度 / 标签分门别类的开源字谜。谜面、谜底、解析，可浏览、搜索、打印，繁简可切。',
+    '猜字谜——按谜种 / 难度 / 标签分门别类的开源字谜。谜面、谜底、解析，可浏览、搜索、打印。',
 
   // 谜书整体住 dist/book/（base=/book/）；根留给 Vue 游戏（进站即玩）。
   // outDir 是 VitePress 顶层键（build.outDir 不生效，实测）；绝对路径防歧义。
   outDir: fileURLToPath(new URL('dist/book', import.meta.url)),
 
-  // 刻意不声明 appearance：主题由 ThemeToggle.vue 通过 data-theme 接管，
-  // 与主站 diuci.com 同一套机制。
+  sitemap: { hostname: origin },
+
+  // 谜书是静态生成页面：每页输出 canonical、OG 与 WebSite/CollectionPage JSON-LD。
+  transformPageData(pageData) {
+    const clean = pageData.relativePath.replace(/\.md$/, '').replace(/(^|\/)index$/, '$1')
+    const pathname = base + clean.split('/').map(encodeURIComponent).join('/')
+    const canonical = new URL(pathname, origin).href
+    const title = pageData.frontmatter.title || pageData.title || '猜字谜'
+    const description = pageData.frontmatter.description || '按谜种、难度与标签浏览字谜，查看谜面、谜底、解析和出处。'
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'WebSite', name: '猜字谜', url: origin + '/' },
+        { '@type': 'CollectionPage', name: title, description, url: canonical, isPartOf: origin + '/book/' },
+      ],
+    }
+    pageData.frontmatter.head = [
+      ...(pageData.frontmatter.head || []),
+      ['link', { rel: 'canonical', href: canonical }],
+      ['meta', { property: 'og:type', content: 'website' }],
+      ['meta', { property: 'og:site_name', content: '丢词夺理' }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: canonical }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(jsonLd).replace(/</g, '\\u003c')],
+    ]
+  },
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: SEAL }],
     ['meta', { name: 'theme-color', content: '#f4ede0' }],
-    ['script', {}, THEME_COLOR],
-    // 与主站同一套字体：圆体标题、楷体解析、衬线正文
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    [
-      'link',
-      {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=ZCOOL+KuaiLe&family=ZCOOL+XiaoWei&display=swap',
-      },
-    ],
+    ['script', {}, THEME_BOOTSTRAP],
   ],
 
   themeConfig: {
@@ -54,18 +69,15 @@ export default defineConfig({
     // 侧栏抽屉的折叠按钮文案
     sidebarMenuLabel: '目录',
 
-    // 顶部导航与主站 diuci.com 同一组、同一顺序、同一措辞（八项乐园）。
-    // 本站「猜谜」是第 5 个乐园，标成当前页。
-    nav: [
-      { text: '首页', link: 'https://diuci.com/' },
-      { text: '学古诗', link: 'https://k12.diuci.com/' },
-      { text: '画甲骨', link: 'https://jiagu.diuci.com/' },
-      { text: '连词', link: 'https://lian.diuci.com/' },
-      { text: '猜谜', link: '/', activeMatch: '^/$|^/book/' },
-      { text: '汉兜', link: 'https://handle.diuci.com/' },
-      { text: '月冕', link: 'https://moon.diuci.com/' },
-      { text: '大作战', link: 'https://ink.diuci.com/' },
-    ],
+    // 顶栏由统一核心的七站配置生成；统一体系之外的站点不进入导航。
+    nav: sites.sites.map(site => ({
+      text: site.label,
+      link: site.id === 'zimi' ? '/' : site.href,
+      target: '_self',
+      rel: 'noopener',
+      noIcon: true,
+      activeMatch: site.id === 'zimi' ? '^/$|^/book/' : undefined,
+    })),
 
     // 侧栏只列简体谜（按谜种分组）；v4 起全站仅简体。
     // 索引页内已按谜种/难度/谜底/标签交叉列出全部谜目，侧栏是快速直达。
@@ -179,17 +191,10 @@ export default defineConfig({
     // v4 页脚单行：左「牌子 · 来源 · 许可」，右「八项乐园 + 邮箱」（与 dc-foot 单行同构）。
     footer: {
       message:
-        '<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 谜面来自 chinese-character-riddle · 古典谜公有领域 · 注释 CC BY 4.0 · 代码 MIT · ' +
+        '<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 谜面来自 k12-chinese-poetry/riddles · 古典谜公有领域 · 注释 CC BY 4.0 · 代码 MIT · ' +
         '<a href="https://k12.diuci.com/legal">版权与免责</a>',
-      copyright:
-        '<a href="https://k12.diuci.com/">学古诗</a> ·' +
-        '<a href="https://jiagu.diuci.com/">画甲骨</a> ·' +
-        '<a href="https://lian.diuci.com/">连词</a> ·' +
-        '<a href="https://zimi.diuci.com/">猜谜</a> ·' +
-        '<a href="https://handle.diuci.com/">汉兜</a> ·' +
-        '<a href="https://moon.diuci.com/">月冕</a> ·' +
-        '<a href="https://ink.diuci.com/">大作战</a> ·' +
-        '<a href="mailto:hi@diuci.com">hi@diuci.com</a>',
+      copyright: sites.sites.map(site => `<a href="${site.id === 'zimi' ? '/' : site.href}">${site.label}</a>`).join(' · ') +
+        ' · <a href="https://k12.diuci.com/legal">版权与免责</a> · <a href="mailto:hi@diuci.com">hi@diuci.com</a>',
     },
 
     lastUpdated: true,

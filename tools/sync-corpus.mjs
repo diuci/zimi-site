@@ -21,8 +21,8 @@ import { dayKey, pickDaily } from '../game/src/logic/daily.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(HERE, '..')
-const CONTENT_ROOT = process.env.CONTENT_ROOT || resolve(ROOT, '../chinese-character-riddle')
-const SOURCE = resolve(CONTENT_ROOT, 'data/riddles.json')
+const CONTENT_ROOT = process.env.CONTENT_ROOT || resolve(ROOT, '../k12-chinese-poetry')
+const SOURCE = resolve(CONTENT_ROOT, 'data/riddles/riddles.json')
 const RIDDLES_DIR = resolve(CONTENT_ROOT, 'riddles')
 const OUT = resolve(ROOT, 'game/src/data/corpus.json')
 

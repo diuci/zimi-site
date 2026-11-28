@@ -4,9 +4,9 @@
 //   字谜工坊 —— 已上线（选拆解字 → 解字台拼装 → 写谜面 → 谜册/挑战链接）
 // 挑战链接（?forge=…）打开时自动切到工坊页。
 import { ref, onMounted } from 'vue'
-import TopNav from './components/TopNav.vue'
-import SiteFooter from './components/SiteFooter.vue'
-import TabBar from './components/TabBar.vue'
+import SiteHeader from '../../vendor/diuci-core/components/SiteHeader.vue'
+import SiteFooter from '../../vendor/diuci-core/components/SiteFooter.vue'
+import MobileTabBar from '../../vendor/diuci-core/components/MobileTabBar.vue'
 import PlayView from './components/PlayView.vue'
 import ForgeView from './components/ForgeView.vue'
 
@@ -25,7 +25,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <TopNav />
+  <SiteHeader current-site="zimi" />
   <div class="app">
     <header class="hdr">
       <h1>猜谜</h1>
@@ -44,6 +44,6 @@ onMounted(() => {
       <ForgeView v-else />
     </main>
   </div>
-  <SiteFooter />
-  <TabBar />
+  <SiteFooter current-site="zimi" left-html='<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 谜面来自 k12-chinese-poetry/riddles · 古典谜公有领域 · 注释 CC BY 4.0 · 代码 MIT' />
+  <MobileTabBar current-site="zimi" />
 </template>

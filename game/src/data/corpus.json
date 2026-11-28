@@ -2566,11 +2566,171 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-10-19",
+    "through": "2026-11-28",
     "added": 0,
     "days": [
       {
         "day": "2026-10-19",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-10-20",
+        "id": "simazhao-zhixin"
+      },
+      {
+        "day": "2026-10-21",
+        "id": "yilun-wanyue"
+      },
+      {
+        "day": "2026-10-22",
+        "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-10-23",
+        "id": "shi'er-ge-yue"
+      },
+      {
+        "day": "2026-10-24",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-10-25",
+        "id": "rifu-yiri"
+      },
+      {
+        "day": "2026-10-26",
+        "id": "bashan-kangding"
+      },
+      {
+        "day": "2026-10-27",
+        "id": "xiaotongban-doufu"
+      },
+      {
+        "day": "2026-10-28",
+        "id": "yiren-tiao-liang-xiaoren"
+      },
+      {
+        "day": "2026-10-29",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-10-30",
+        "id": "sanguo-qimen"
+      },
+      {
+        "day": "2026-10-31",
+        "id": "taiyang-gua-zai-shushao"
+      },
+      {
+        "day": "2026-11-01",
+        "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-11-02",
+        "id": "shi'er-ge-yue"
+      },
+      {
+        "day": "2026-11-03",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-11-04",
+        "id": "banged-bandu"
+      },
+      {
+        "day": "2026-11-05",
+        "id": "waimian-yikou-quan"
+      },
+      {
+        "day": "2026-11-06",
+        "id": "zhulan-dashui"
+      },
+      {
+        "day": "2026-11-07",
+        "id": "duo-yiban"
+      },
+      {
+        "day": "2026-11-08",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-11-09",
+        "id": "sanguo-qimen"
+      },
+      {
+        "day": "2026-11-10",
+        "id": "riyue-hebi"
+      },
+      {
+        "day": "2026-11-11",
+        "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-11-12",
+        "id": "bashiba"
+      },
+      {
+        "day": "2026-11-13",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-11-14",
+        "id": "shikou-xinsi"
+      },
+      {
+        "day": "2026-11-15",
+        "id": "yijian-chuanxin"
+      },
+      {
+        "day": "2026-11-16",
+        "id": "zhulan-dashui"
+      },
+      {
+        "day": "2026-11-17",
+        "id": "cizi-yongxin-fang-wude"
+      },
+      {
+        "day": "2026-11-18",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-11-19",
+        "id": "simazhao-zhixin"
+      },
+      {
+        "day": "2026-11-20",
+        "id": "yidian-yiheng-chang"
+      },
+      {
+        "day": "2026-11-21",
+        "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-11-22",
+        "id": "shi'er-ge-yue"
+      },
+      {
+        "day": "2026-11-23",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-11-24",
+        "id": "yikou-yao-niuban"
+      },
+      {
+        "day": "2026-11-25",
+        "id": "yijia-shiyi-jiukou"
+      },
+      {
+        "day": "2026-11-26",
+        "id": "dajiao-chuan-xiaoxie"
+      },
+      {
+        "day": "2026-11-27",
+        "id": "wangyou-zoudian"
+      },
+      {
+        "day": "2026-11-28",
         "id": "bantui-banjiu"
       }
     ],

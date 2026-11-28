@@ -2,28 +2,40 @@
   "name": "zimi-site",
   "version": "1.0.0",
   "private": true,
-  "description": "字谜分站（VitePress 静态页 + Vue 游戏端）· 内容来自 diuci/chinese-character-riddle",
+  "description": "字谜分站（VitePress 静态页 + Vue 游戏端）· 内容来自 diuci/k12-chinese-poetry",
   "type": "module",
   "scripts": {
-    "prebuild": "python tools/build-site.py",
-    "dev": "npm run prebuild && vitepress dev site",
-    "dev:game": "vite",
-    "build": "npm run prebuild && vitepress build site && vite build",
-    "build:game": "vite build",
+    "prebuild": "npm run check:core && npm run sync:core && python tools/build-site.py",
+    "dev": "npm run prebuild && node tools/seo.mjs && vitepress dev site",
+    "dev:game": "npm run prebuild:game && node tools/seo.mjs && vite",
+    "build": "node tools/seo.mjs && vitepress build site && vite build && node tools/seo.mjs --check",
+    "prebuild:game": "npm run check:core && npm run sync:core",
+    "build:game": "node tools/seo.mjs && vite build",
+    "sync:core": "node ../diuci-core/tools/sync.mjs --target .",
+    "check:seo": "node tools/seo.mjs --check",
+    "sync:pages": "node tools/sync-pages.mjs",
+    "check:pages": "node tools/sync-pages.mjs --check",
     "preview": "vite preview",
     "sync:corpus": "node tools/sync-corpus.mjs",
     "check:corpus": "node tools/sync-corpus.mjs --check",
     "check:puzzle": "node tools/check-puzzle.mjs",
     "check:forge": "node tools/check-forge.mjs",
+    "check:ui": "node tools/check-ui.mjs",
     "check:core": "node tools/check-core.mjs",
-    "verify": "node tools/sync-corpus.mjs --selftest && node tools/check-puzzle.mjs --selftest && node tools/check-forge.mjs --selftest && npm run build && npm run check:corpus && npm run check:puzzle && npm run check:forge && node tools/check-legal.mjs && python tools/check-pages.py && node tools/check-typography.mjs && node tools/check-ui.mjs && node tools/check-core.mjs"
+    "verify": "npm run check:core && node tools/sync-corpus.mjs --selftest && node tools/check-puzzle.mjs --selftest && node tools/check-forge.mjs --selftest && node tools/check-ui.mjs --selftest && node tools/check-core.mjs --selftest && node tools/seo.mjs --selftest && npm run build && npm run check:corpus && npm run check:puzzle && npm run check:forge && node tools/check-legal.mjs && python tools/check-pages.py && node tools/check-typography.mjs && npm run check:ui && npm run check:core && npm run check:seo"
   },
   "dependencies": {
     "vue": "^3.5.13"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.0.7",
+    "vite": "^6.4.6",
     "vitepress": "^1.6.4"
+  },
+  "overrides": {
+    "vitepress": {
+      "vite": "$vite",
+      "esbuild": "^0.25.12"
+    }
   }
 }

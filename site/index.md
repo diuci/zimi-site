@@ -3,14 +3,14 @@ layout: home
 hero:
   name: 谜库
   text: 98 道古典字谜，成书于此
-  tagline: 谜面、谜底、解析按谜种与难度交叉索引，可浏览、可搜索、可打印，繁简可切。
+  tagline: 谜面、谜底、解析按谜种与难度交叉索引，可浏览、可搜索、可打印。
   actions:
     - theme: brand
       text: 浏览谜库
       link: /riddles/索引
     - theme: alt
       text: 回去玩谜
-      link: /
+      link: https://zimi.diuci.com/
 features:
   - icon: 🗓
     title: 每日一谜
@@ -23,5 +23,5 @@ features:
     details: 挑一个字亲手拼出来，写上你的谜面，生成挑战链接发给朋友。
   - icon: 📄
     title: 谜书与打印
-    details: 谜面 / 谜底 / 解析按谜种与难度交叉索引，繁简可切，A4 打印版给家长和老师。
+    details: 谜面 / 谜底 / 解析按谜种与难度交叉索引，A4 打印版给家长和老师。
 ---

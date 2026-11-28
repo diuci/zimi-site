@@ -2,7 +2,7 @@
 
 ## 五类来源交叉校验
 
-每篇 frontmatter 的 `source` 字段记录来源代号。汇总台账见内容仓 [PROVENANCE](https://github.com/diuci/chinese-character-riddle/blob/main/PROVENANCE.md)。
+每篇 frontmatter 的 `source` 字段记录来源代号。汇总台账见内容仓 [PROVENANCE](https://github.com/diuci/k12-chinese-poetry/tree/main/docs/riddles)。
 
 | 代号 | 来源 | 许可 | 用途 |
 |---|---|---|---|
