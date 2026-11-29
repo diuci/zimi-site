@@ -86,6 +86,7 @@ export default defineConfig({
         text: '开始',
         items: [
           { text: '索引', link: '/riddles/索引' },
+          { text: '字谜清单', link: '/list' },
           { text: '打印版', link: '/print' },
           { text: '指南', link: '/guide' },
         ],
@@ -172,19 +173,6 @@ export default defineConfig({
       },
     ],
 
-    search: {
-      provider: 'local',
-      options: {
-        detailedView: true,
-        miniSearch: {
-          searchOptions: {
-            fuzzy: 0.2,
-            prefix: true,
-            boost: { title: 4, answer: 3 },
-          },
-        },
-      },
-    },
 
     outline: { level: [2, 3], label: '本页目录' },
 

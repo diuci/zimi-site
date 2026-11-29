@@ -4,7 +4,7 @@
 // 三件事，任何一件失败即 exit 1：
 //   1. LICENSE 存在。
 //   2. site/ 里不得出现「绝对安全 / 100%无版权 / 保证无版权」等绝对化表述。
-//   3. 必须有侵权联系入口（hi@diuci.com）。
+//   3. 必须有侵权联系入口（主站法律中心或 hi@diuci.com）。
 //
 // 用法：node tools/check-legal.mjs  /  node tools/check-legal.mjs --selftest
 
@@ -14,7 +14,7 @@ import { tmpdir } from 'node:os'
 
 const ROOT = resolve(process.cwd())
 const ABSOLUTE = /(绝对安全|绝对无版权|百分百无版权|100%无版权|保证无版权|百分之百安全)/gu
-const CONTACT = /hi@diuci\.com/
+const CONTACT = /hi@diuci\.com|https:\/\/diuci\.com\/legal\//
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
@@ -44,7 +44,7 @@ function check(root) {
       if (CONTACT.test(text)) contactSeen = true
     }
   }
-  if (!contactSeen) failures.push('找不到侵权联系入口 hi@diuci.com')
+  if (!contactSeen) failures.push('找不到侵权联系入口（主站法律中心或 hi@diuci.com）')
   return failures
 }
 
