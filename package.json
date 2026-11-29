@@ -8,7 +8,7 @@
     "prebuild": "npm run check:core && npm run sync:core && python tools/build-site.py",
     "dev": "npm run prebuild && node tools/seo.mjs && vitepress dev site",
     "dev:game": "npm run prebuild:game && node tools/seo.mjs && vite",
-    "build": "node tools/seo.mjs && vitepress build site && node tools/finalize-404.mjs && vite build && node tools/seo.mjs --check",
+    "build": "node tools/seo.mjs && vitepress build site && node -e \"require('node:fs').rmSync('site/.vitepress/dist/assets',{recursive:true,force:true})\" && vite build && node tools/finalize-404.mjs && node tools/seo.mjs --check",
     "prebuild:game": "npm run check:core && npm run sync:core",
     "build:game": "node tools/seo.mjs && vite build",
     "sync:core": "node ../diuci-core/tools/sync.mjs --target .",
