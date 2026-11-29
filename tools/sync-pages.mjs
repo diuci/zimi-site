@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const SOURCE = path.join(ROOT, 'site', '.vitepress', 'dist')
-const GENERATED = ['.nojekyll', '404.html', 'CNAME', 'assets', 'book', 'catalog.json', 'guide.html', 'hashmap.json', 'index.html', 'play', 'print.html', 'riddles', 'robots.txt', 'sitemap.xml', 'sources.html', 'vp-icons.css']
+const GENERATED = ['.nojekyll', '404.html', 'CNAME', 'assets', 'book', 'catalog.json', 'chrome-runtime', 'guide.html', 'hashmap.json', 'index.html', 'play', 'print.html', 'riddles', 'robots.txt', 'sitemap.xml', 'sources.html', 'vp-icons.css']
 const check = process.argv.includes('--check')
 
 function walk(dir) {

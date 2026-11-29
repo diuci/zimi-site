@@ -607,11 +607,46 @@ body::after {
   color: var(--ink);
 }
 
-/* ---------------------------------------------------------------- 打印版 */
-.page-break {
-  page-break-before: always;
+/* ---------------------------------------------------------------- 字谜清单 */
+.riddle-list-toolbar,.riddle-print-toolbar{display:flex;justify-content:flex-end;gap:10px;margin:0 0 18px}
+.riddle-list-toolbar a,.riddle-print-toolbar button,.riddle-print-toolbar a{
+  display:inline-flex;align-items:center;justify-content:center;min-height:var(--dc-control-h);padding:8px 16px;
+  border:1px solid var(--cinnabar);border-radius:var(--dc-control-radius);background:var(--c-primary);
+  color:var(--on-accent);font-family:var(--round);text-decoration:none;cursor:pointer
 }
+.riddle-list-group{padding:22px 0 8px;border-top:1px dashed var(--line)}
+.riddle-list-group>h2{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;font-family:var(--round)}
+.riddle-list-group>h2 span{font-size:14px;color:var(--ink-faint);font-weight:400}
+.riddle-list-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.riddle-list-item{display:flex;flex-direction:column;gap:5px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface-hi);color:var(--ink);text-decoration:none}
+.riddle-list-item:hover{border-color:var(--cinnabar)}
+.riddle-list-item b{font-family:var(--round);font-size:17px;font-weight:400}
+.riddle-list-item span{font-size:12px;color:var(--cinnabar)}
+.riddle-list-item em{font-family:var(--serif);font-size:14px;color:var(--ink-soft);font-style:normal;line-height:1.7}
+
+/* ---------------------------------------------------------------- A4 打印版 */
+.riddle-print-toolbar a{background:var(--surface-hi);color:var(--ink);border-color:var(--line)}
+.riddle-print-document{max-width:760px;margin:0 auto;padding:28px;background:var(--surface-hi);border:1px solid var(--line);border-radius:14px}
+.riddle-print-cover{padding-bottom:20px;margin-bottom:24px;border-bottom:2px solid var(--ink)}
+.riddle-print-cover p{color:var(--ink-soft)}
+.riddle-puzzle-section>h2,.riddle-answer-section>h2{padding-bottom:8px;border-bottom:1px solid var(--line);font-family:var(--round)}
+.riddle-print-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.riddle-print-card{min-height:190px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);break-inside:avoid;page-break-inside:avoid}
+.riddle-print-card>span{font-size:11px;color:var(--ink-faint);letter-spacing:.06em}
+.riddle-print-card h3{margin:10px 0;font-family:var(--round);font-size:18px;font-weight:400}
+.riddle-print-card p{font-family:var(--serif);font-size:16px;line-height:1.8}
+.riddle-print-card em{display:block;margin-top:18px;font-size:12px;color:var(--ink-faint);font-style:normal}
+.riddle-answer-section{margin-top:30px}
+.riddle-answer-card{padding:14px 0;border-bottom:1px dotted var(--line);break-inside:avoid;page-break-inside:avoid}
+.riddle-answer-card h3{margin:0 0 6px;font-family:var(--round);font-size:16px;font-weight:400}
+.riddle-answer-card p{font-size:14px;line-height:1.8;color:var(--ink-soft)}
+.riddle-answer-card p+p{margin-top:5px}
+
 @media print {
+  @page { size: A4; margin: 14mm; }
+  .dc-nav,
+  .dc-foot,
+  .dc-tabbar,
   .VPSidebar,
   .VPNavBar,
   .VPLocalNav,
@@ -619,46 +654,34 @@ body::after {
   .vp-doc .header-anchor,
   .VPFooter,
   .VPDocAside,
-  .dc-tabbar {
+  .riddle-print-toolbar {
     display: none !important;
   }
-  .vp-doc,
-  .VPDoc,
-  .VPPage {
-    padding: 0 !important;
-    margin: 0 !important;
-    max-width: 100% !important;
-  }
-  .Content {
-    position: static !important;
-    height: auto !important;
-    overflow: visible !important;
-  }
-  body {
-    background: #fff !important;
-    color: #000 !important;
-    font-size: 11pt;
-  }
-  body::before,
-  body::after {
-    display: none !important;
-  }
-  .vp-doc h1 {
-    font-size: 16pt;
-    border-bottom: 1px solid #999;
-  }
-  .vp-doc blockquote {
-    border: 1px solid #ccc;
-    background: #fff;
-  }
-  a {
-    text-decoration: none;
-    color: #000;
-  }
+  .vp-doc,.VPDoc,.VPPage{padding:0 !important;margin:0 !important;max-width:100% !important}
+  .Content{position:static !important;height:auto !important;overflow:visible !important}
+  body{background:#fff !important;color:#000 !important;font-size:11pt}
+  body::before,body::after{display:none !important}
+  .riddle-print-document{max-width:100% !important;margin:0 !important;padding:0 !important;border:0 !important;background:#fff !important}
+  .riddle-print-cover h1{font-size:20pt !important}
+  .riddle-print-cover p{font-size:10pt !important;color:#000 !important}
+  .riddle-puzzle-section>h2,.riddle-answer-section>h2{font-size:16pt !important;color:#000 !important}
+  .riddle-print-grid{grid-template-columns:1fr 1fr;gap:10mm}
+  .riddle-print-card{min-height:44mm;border-color:#777;background:#fff !important}
+  .riddle-print-card h3{font-size:12pt !important;color:#000 !important}
+  .riddle-print-card p{font-size:11pt !important;color:#000 !important}
+  .riddle-print-card>span,.riddle-print-card em{color:#444 !important}
+  .riddle-answer-section{break-before:page;page-break-before:always;margin-top:0}
+  .riddle-answer-card h3{font-size:11pt !important;color:#000 !important}
+  .riddle-answer-card p{font-size:10pt !important;color:#000 !important}
+  .vp-doc blockquote{border:1px solid #ccc;background:#fff}
+  a{text-decoration:none;color:#000}
 }
 
 /* 移动端底栏与菜单使用核心 chrome.css；这里只调整 VitePress 自己的导航高度。 */
 @media (max-width: 768px) {
+  .riddle-list-grid { grid-template-columns: 1fr; }
+  .riddle-print-grid { grid-template-columns: 1fr; }
+  .riddle-print-document { padding: 18px; }
   :root { --vp-nav-height: var(--dc-nav-h); }
   .dc-menu { top: var(--dc-nav-h); }
   .VPFooter .container { padding: 14px 16px; }

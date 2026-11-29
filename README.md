@@ -17,7 +17,7 @@ k12-chinese-poetry                 zimi-site（本仓）
 └── LICENSE / PROVENANCE      └── .github/workflows/deploy.yml
 ```
 
-`site/riddles/`、`site/print.md`、`site/public/catalog.json` 都是
+`site/riddles/`、`site/list.md`、`site/print.md`、`site/public/catalog.json` 都是
 `tools/build-site.py` 在 CI 中生成的产物，不入库。
 
 ## 本地开发

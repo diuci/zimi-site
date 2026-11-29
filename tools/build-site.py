@@ -5,7 +5,7 @@
 zimi-site 只存呈现层。内容全部来自 diuci/k12-chinese-poetry，
 由 CI 在 CONTENT_ROOT 检出。本脚本：
   1. 拷贝 CONTENT_ROOT/riddles/**/*.md（除 索引.md）→ site/riddles/
-  2. 从 CONTENT_ROOT/data/riddles/riddles.json 生成 site/riddles/索引.md 与 site/public/catalog.json
+  2. 从 CONTENT_ROOT/data/riddles/riddles.json 生成索引、字谜清单、A4 打印版与 catalog.json
 
 分站单向读内容仓，不读其他分站；按需取字段。产物可复算。
 
@@ -16,6 +16,8 @@ zimi-site 只存呈现层。内容全部来自 diuci/k12-chinese-poetry，
 
 import argparse
 import json
+import re
+from html import escape as esc
 import os
 import shutil
 import sys
@@ -32,7 +34,9 @@ def _content_root():
 def render_index(riddles):
     lines = ['# 字谜索引', '',
              '> 由 `tools/build-site.py` 从内容仓 `data/riddles/riddles.json` 生成，共 %d 篇。' % len(riddles), '',
-             '按谜种分组，组内按难度排序。']
+             '按谜种分组，组内按难度排序。',
+             '',
+             '[打开字谜清单](/list) · [打开 A4 打印版](/print)']
     bytype = {}
     for r in riddles:
         bytype.setdefault(str(r.get('type') or '?'), []).append(r)
@@ -42,6 +46,61 @@ def render_index(riddles):
         for r in items:
             lines.append('- [%s](%s) → **%s**（难度 %d）' % (
                 r.get('title'), r.get('path').replace('riddles/', '', 1), r.get('answer'), r.get('difficulty') or 0))
+    return '\n'.join(lines).rstrip() + '\n'
+
+
+def riddle_details(riddle, content_root):
+    page = content_root / str(riddle.get('path') or '')
+    if not page.exists():
+        return str(riddle.get('title') or ''), ''
+    body = page.read_text(encoding='utf8')
+    clue = re.search(r'\*\*谜面\*\*：([^\n]+)', body)
+    explanation = ''
+    if '## 解析' in body:
+        explanation = body.split('## 解析', 1)[1].split('## 出处', 1)[0].strip()
+        explanation = re.sub(r'[\`*_#>]', '', explanation)
+        explanation = re.sub(r'\s*\n\s*', '', explanation)
+    return (clue.group(1).strip() if clue else str(riddle.get('title') or '')), explanation
+
+
+def render_list(riddles, content_root):
+    lines = ['---', 'title: 字谜清单', '---', '', '# 字谜清单', '',
+             '共 %d 篇，按谜种和难度排列。适合浏览、挑选和安排猜谜顺序。' % len(riddles), '',
+             '<div class="riddle-list-toolbar"><a href="/print">打开 A4 打印版 →</a></div>']
+    bytype = {}
+    for r in riddles:
+        bytype.setdefault(str(r.get('type') or '其他'), []).append(r)
+    for kind in sorted(bytype):
+        items = sorted(bytype[kind], key=lambda r: (r.get('difficulty') or 0, str(r.get('title') or '')))
+        lines += ['', '<section class="riddle-list-group">', '  <h2>%s<span>%d 篇</span></h2>' % (esc(kind), len(items)), '  <div class="riddle-list-grid">']
+        for r in items:
+            clue, _ = riddle_details(r, content_root)
+            href = str(r.get('path') or '').replace('riddles/', '', 1)
+            href = re.sub(r'\.md$', '', href)
+            lines.append('    <a class="riddle-list-item" href="/riddles/%s"><b>%s</b><span>难度 %d</span><em>%s</em></a>' % (
+                esc(href), esc(r.get('title') or ''), r.get('difficulty') or 0, esc(clue)))
+        lines += ['  </div>', '</section>']
+    return '\n'.join(lines).rstrip() + '\n'
+
+
+def render_print(riddles, content_root):
+    lines = ['---', 'title: 字谜打印版', '---', '',
+             '<div class="riddle-print-toolbar"><button type="button" onclick="window.print()">打印这一页</button><a href="/list">返回字谜清单</a></div>',
+             '<div class="riddle-print-document">',
+             '  <header class="riddle-print-cover"><h1>字谜 · A4 打印版</h1><p>共 %d 篇。先猜谜面，答案与解析统一放在最后。</p></header>' % len(riddles)]
+    ordered = sorted(riddles, key=lambda r: (str(r.get('type') or ''), r.get('difficulty') or 0, str(r.get('title') or '')))
+    lines.append('  <section class="riddle-puzzle-section"><h2>谜面</h2><div class="riddle-print-grid">')
+    for number, r in enumerate(ordered, 1):
+        clue, _ = riddle_details(r, content_root)
+        stars = '★' * (r.get('difficulty') or 0)
+        lines.append('    <article class="riddle-print-card"><span>%d · %s · %s</span><h3>%s</h3><p>%s</p><em>谜底：____________</em></article>' % (
+            number, esc(r.get('type') or '其他'), stars, esc(r.get('title') or ''), esc(clue)))
+    lines += ['  </div></section>', '  <section class="riddle-answer-section"><h2>答案与解析</h2>']
+    for number, r in enumerate(ordered, 1):
+        _, explanation = riddle_details(r, content_root)
+        lines.append('    <article class="riddle-answer-card"><h3>%d. %s</h3><p><b>谜底：%s</b></p><p>%s</p></article>' % (
+            number, esc(r.get('title') or ''), esc(r.get('answer') or ''), esc(explanation)))
+    lines += ['  </section>', '</div>']
     return '\n'.join(lines).rstrip() + '\n'
 
 
@@ -78,7 +137,10 @@ def build(content_root, site_dir):
     }
     (out_public / 'catalog.json').write_text(
         json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    (out_riddles / '索引.md').write_text(render_index(payload.get('riddles', [])), encoding='utf-8')
+    riddles = payload.get('riddles', [])
+    (out_riddles / '索引.md').write_text(render_index(riddles), encoding='utf-8')
+    (site_dir / 'list.md').write_text(render_list(riddles, content_root), encoding='utf-8')
+    (site_dir / 'print.md').write_text(render_print(riddles, content_root), encoding='utf-8')
     return copied, payload.get('count', 0)
 
 
@@ -109,6 +171,11 @@ def selftest():
             failures.append('索引页未生成')
         if not (site / 'public' / 'catalog.json').exists():
             failures.append('catalog 未生成')
+        if not (site / 'list.md').exists() or not (site / 'print.md').exists():
+            failures.append('清单/打印版未生成')
+        printed = (site / 'print.md').read_text(encoding='utf-8')
+        if '山上还有山' not in printed or '答案与解析' not in printed or '两山相叠' not in printed:
+            failures.append('打印版缺谜面、答案或解析')
         cat = json.loads((site / 'public' / 'catalog.json').read_text(encoding='utf-8'))
         if cat.get('count') != 1:
             failures.append('catalog count 错')
