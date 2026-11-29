@@ -44,6 +44,6 @@ onMounted(() => {
       <ForgeView v-else />
     </main>
   </div>
-  <SiteFooter current-site="zimi" left-html='<a href="https://diuci.com/">丢词夺理 diuci.com</a> · 谜面来自 k12-chinese-poetry/riddles · 古典谜公有领域 · 注释 CC BY 4.0 · 代码 MIT' />
+  <SiteFooter />
   <MobileTabBar current-site="zimi" />
 </template>
