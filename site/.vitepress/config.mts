@@ -72,7 +72,9 @@ export default defineConfig({
     // 顶栏由统一核心的七站配置生成；统一体系之外的站点不进入导航。
     nav: sites.sites.map(site => ({
       text: site.label,
-      link: site.id === 'zimi' ? '/' : site.href,
+      // 本站游戏住在根路径，但 VitePress base=/book/ 会把 '/' 解析成 /book/；
+      // 用统一配置里的绝对地址才能点「猜谜」回到游戏根域，而不是谜书首页。
+      link: site.href,
       target: '_self',
       rel: 'noopener',
       noIcon: true,
