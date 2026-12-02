@@ -29,8 +29,10 @@ const saved = ref(load())
 const link = ref('')
 const note = ref('')
 const challenge = ref(null) // ?forge= 来的挑战
-const playResult = ref('') // 挑战/试玩的判定
-const playPick = ref('')
+// 逐条独立作答：谜册按条目 at 索引，挑战卡用固定 key，互不串味。
+const playPicks = ref(new Map())
+const playResults = ref(new Map())
+const CHALLENGE_KEY = 'challenge'
 
 function load() {
   try { return JSON.parse(localStorage.getItem(FKEY)) || [] } catch { return [] }
@@ -51,8 +53,6 @@ onMounted(() => {
 function pickChar(r) {
   picked.value = r
   step.value = 2
-  playResult.value = ''
-  playPick.value = ''
 }
 
 function onSolved() {
@@ -89,26 +89,34 @@ function removeEntry(at) {
   persist()
 }
 
-function tryPlay(entry) {
-  playResult.value = String(playPick.value).trim() === String(entry.answer) ? 'ok' : 'fail'
+function setPick(key, value) {
+  playPicks.value.set(key, value)
+}
+
+function tryPlay(key, answer) {
+  const guess = String(playPicks.value.get(key) || '').trim()
+  playResults.value.set(key, guess === String(answer) ? 'ok' : 'fail')
 }
 </script>
 
 <template>
   <section class="forge">
+    <!-- 提示独立置顶：坏挑战链接、复制链接等反馈不再藏进「我的谜册」 -->
+    <p v-if="note" class="note-top">{{ note }}</p>
+
     <!-- 挑战模式：链接里带来的一谜 -->
     <div v-if="challenge" class="card">
       <h2>向你挑战</h2>
       <p class="byline">{{ challenge.author }} 出题</p>
       <div class="mian">{{ challenge.clue }}</div>
-      <template v-if="playResult !== 'ok'">
+      <template v-if="playResults.get(CHALLENGE_KEY) !== 'ok'">
         <TypingPad
           seed="forge-challenge"
           :answer="challenge.answer"
           :char-pool="CHAR_POOL"
-          @pick="c => { playPick = c; tryPlay({ answer: challenge.answer }) }"
+          @pick="c => { setPick(CHALLENGE_KEY, c); tryPlay(CHALLENGE_KEY, challenge.answer) }"
         />
-        <p v-if="playResult === 'fail'" class="miss">不对，再想想</p>
+        <p v-if="playResults.get(CHALLENGE_KEY) === 'fail'" class="miss">不对，再想想</p>
       </template>
       <div v-else class="win">
         答对了，就是「<b class="big">{{ challenge.answer }}</b>」
@@ -164,17 +172,23 @@ function tryPlay(entry) {
         <div class="entry-main">
           <div class="entry-clue">{{ e.clue }}</div>
           <div class="entry-by">{{ e.author }} 出 · 谜底「{{ e.answer }}」</div>
-          <div v-if="playResult === 'ok' && playPick" class="win">猜中了！</div>
-          <p v-else-if="playResult === 'fail'" class="miss">不对，再想想</p>
+          <div v-if="playResults.get(e.at) === 'ok'" class="win">猜中了！</div>
+          <p v-else-if="playResults.get(e.at) === 'fail'" class="miss">不对，再想想</p>
         </div>
         <div class="entry-ops">
-          <input v-model="playPick" maxlength="1" class="mininput" placeholder="猜" @keydown.enter="tryPlay(e)">
+          <input
+            :value="playPicks.get(e.at) || ''"
+            maxlength="1"
+            class="mininput"
+            placeholder="猜"
+            @input="setPick(e.at, $event.target.value)"
+            @keydown.enter="tryPlay(e.at, e.answer)"
+          >
           <button class="ghostbtn" @click="copyLink(e)">复制链接</button>
           <button class="ghostbtn danger" @click="removeEntry(e.at)">删</button>
         </div>
       </div>
       <p v-if="link" class="linkrow">{{ link }}</p>
-      <p v-if="note" class="byline">{{ note }}</p>
     </div>
   </section>
 </template>
@@ -187,6 +201,12 @@ function tryPlay(entry) {
 .card h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 19px; }
 .lead { margin: 0 0 12px; color: var(--ink-soft); font-size: 14px; }
 .byline { color: var(--ink-faint); font-size: 13px; }
+.note-top {
+  margin: 0 0 12px; padding: 8px 12px;
+  border: 1px solid var(--line); border-radius: 9px;
+  background: var(--surface-hi); color: var(--c-primary);
+  font-size: 13.5px;
+}
 .chars { display: flex; flex-wrap: wrap; gap: 8px; }
 .charbtn {
   width: 52px; height: 52px;

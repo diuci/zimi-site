@@ -47,6 +47,7 @@ const result = ref('') // ok | fail
 const hintUsed = ref(false)
 const fails = ref(0)
 const lastPts = ref(0)
+const repeat = ref(false) // 本题此前已答对过：只回看，不再计分与加连击
 const note = ref('')
 const practice = ref(loadJSON(PKEY, { score: 0, combo: 0, best: 0, right: 0, wrong: 0, solved: [], noHint: [] }))
 // 旧版存档没有 solved/noHint 两个数组：载入后补默认值，成就口径才不会读出 undefined
@@ -93,6 +94,7 @@ function startRiddle(r, { isFrozen = false, dayStr = '' } = {}) {
   hintUsed.value = false
   fails.value = 0
   lastPts.value = 0
+  repeat.value = false
   note.value = ''
   style.value = r.structure ? 'strip' : 'typing'
   level.value = 'easy'
@@ -151,19 +153,24 @@ function settle(ok) {
     result.value = 'ok'
     phase.value = 'revealed'
     if (props.mode === 'practice') {
-      const pts = scoreAnswer({ ok: true, difficulty: effDiff.value, combo: practice.value.combo, hint: hintUsed.value })
+      // 同一题重新遇到只算复习：0 分、连击不动，避免反复刷同一题涨分涨连击
+      repeat.value = practice.value.solved.includes(riddle.value.id)
+      const pts = repeat.value
+        ? 0
+        : scoreAnswer({ ok: true, difficulty: effDiff.value, combo: practice.value.combo, hint: hintUsed.value })
       lastPts.value = pts
-      const solved = practice.value.solved.includes(riddle.value.id)
+      const solved = repeat.value
         ? practice.value.solved : [...practice.value.solved, riddle.value.id]
       // 无提示解出才进 noHint（成就「不用拐杖」的数据源）
       const noHint = (!hintUsed.value && !practice.value.noHint.includes(riddle.value.id))
         ? [...practice.value.noHint, riddle.value.id] : practice.value.noHint
+      const combo = repeat.value ? practice.value.combo : nextCombo(practice.value.combo, true)
       practice.value = {
         ...practice.value,
         score: practice.value.score + pts,
-        combo: nextCombo(practice.value.combo, true),
-        best: Math.max(practice.value.best, nextCombo(practice.value.combo, true)),
-        right: practice.value.right + 1,
+        combo,
+        best: Math.max(practice.value.best, combo),
+        right: practice.value.right + (repeat.value ? 0 : 1),
         solved,
         noHint,
       }
@@ -307,7 +314,9 @@ onMounted(() => {
         </div>
         <div v-if="hintParts" class="struct">{{ hintParts }}</div>
         <div class="jie">{{ riddle.jie }}</div>
-        <div v-if="mode === 'practice' && result === 'ok'" class="pts">+{{ lastPts }} 分</div>
+        <div v-if="mode === 'practice' && result === 'ok'" class="pts">
+          {{ repeat ? '这题之前答对过，不再计分' : '+' + lastPts + ' 分' }}
+        </div>
         <div class="actions">
           <button v-if="mode === 'practice'" class="mainbtn" @click="startPractice">下一题</button>
           <button v-if="mode === 'practice' && result === 'fail'" class="ghostbtn" @click="startPractice">换一题</button>
