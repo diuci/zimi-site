@@ -252,12 +252,27 @@ body::after {
   background: transparent !important;
   border-right: 1px solid var(--line) !important;
 }
+/* 桌面侧栏固定在统一顶栏下方，正文整体右移让出它的宽度。
+   不能用 position:static：.Layout 是纵向 flex，侧栏会占一整行把正文顶到千像素以下。 */
 @media (min-width: 960px) {
   .VPSidebar {
-    position: static !important;
+    position: fixed !important;
+    top: var(--vp-nav-height) !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: var(--vp-sidebar-width) !important;
+    max-width: var(--vp-sidebar-width) !important;
+    height: auto !important;
     max-height: none !important;
-    overflow: visible !important;
-    padding-top: var(--vp-nav-height) !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    scrollbar-width: none !important;
+    padding-top: 0 !important;
+    background: var(--vp-c-bg) !important;
+    z-index: 10 !important;
+  }
+  .VPContent.has-sidebar {
+    padding-left: var(--vp-sidebar-width) !important;
   }
   .VPSidebar::-webkit-scrollbar {
     display: none !important;
@@ -611,8 +626,8 @@ body::after {
 .riddle-list-toolbar,.riddle-print-toolbar{display:flex;justify-content:flex-end;gap:10px;margin:0 0 18px}
 .riddle-list-toolbar a,.riddle-print-toolbar button,.riddle-print-toolbar a{
   display:inline-flex;align-items:center;justify-content:center;min-height:var(--dc-control-h);padding:8px 16px;
-  border:1px solid var(--cinnabar);border-radius:var(--dc-control-radius);background:var(--c-primary);
-  color:var(--on-accent);font-family:var(--round);text-decoration:none;cursor:pointer
+  border:1px solid var(--cinnabar);border-radius:var(--dc-control-radius);background:var(--cinnabar);
+  color:var(--on-accent);font-family:var(--round);font-size:var(--dc-fs-body);text-decoration:none;cursor:pointer
 }
 .riddle-list-group{padding:22px 0 8px;border-top:1px dashed var(--line)}
 .riddle-list-group>h2{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;font-family:var(--round)}
