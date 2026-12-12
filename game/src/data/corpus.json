@@ -2566,8 +2566,8 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-12-02",
-    "added": 4,
+    "through": "2026-12-11",
+    "added": 9,
     "days": [
       {
         "day": "2026-10-19",
@@ -2748,6 +2748,42 @@
       {
         "day": "2026-12-02",
         "id": "jiushijiu"
+      },
+      {
+        "day": "2026-12-03",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-12-04",
+        "id": "banqing-banzi"
+      },
+      {
+        "day": "2026-12-05",
+        "id": "simian-boutu-feng"
+      },
+      {
+        "day": "2026-12-06",
+        "id": "erliang-mianhua"
+      },
+      {
+        "day": "2026-12-07",
+        "id": "shizai-gaige-jiuguo-gai"
+      },
+      {
+        "day": "2026-12-08",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-12-09",
+        "id": "simazhao-zhixin"
+      },
+      {
+        "day": "2026-12-10",
+        "id": "riyue-hebi"
+      },
+      {
+        "day": "2026-12-11",
+        "id": "shangxia-xianglian"
       }
     ],
     "ghosts": {}

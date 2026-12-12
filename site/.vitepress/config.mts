@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 import sites from '../../vendor/diuci-core/config/sites.json'
 import { THEME_BOOTSTRAP } from '../../vendor/diuci-core/runtime/theme.mjs'
 
-// 字谜分站：zimi.diuci.com。内容来自 diuci/k12-chinese-poetry/riddles，CI 检出后生成。
+// 字谜分站：zimi.diuci.com。内容来自 diuci/chinese-character-riddle/riddles，CI 检出后生成。
 // 进站即玩（PLAN-全站统一-v2 §3.2）：根路径是 Vue 游戏；谜书整体住 /book/ 下。
 const base = '/book/'
 const origin = 'https://zimi.diuci.com'
