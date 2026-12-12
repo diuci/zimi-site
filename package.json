@@ -2,7 +2,7 @@
   "name": "zimi-site",
   "version": "1.0.0",
   "private": true,
-  "description": "字谜分站（VitePress 静态页 + Vue 游戏端）· 内容来自 diuci/k12-chinese-poetry",
+  "description": "字谜分站（VitePress 静态页 + Vue 游戏端）· 内容来自 diuci/chinese-character-riddle",
   "type": "module",
   "scripts": {
     "prebuild": "npm run check:core && npm run sync:core && python tools/build-site.py",

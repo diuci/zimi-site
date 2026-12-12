@@ -2,15 +2,15 @@
 # -*- coding: utf-8 -*-
 """build-site.py — 从内容仓生成字谜分站页面
 
-zimi-site 只存呈现层。内容全部来自 diuci/k12-chinese-poetry，
+zimi-site 只存呈现层。内容全部来自 diuci/chinese-character-riddle（字谜真源仓），
 由 CI 在 CONTENT_ROOT 检出。本脚本：
   1. 拷贝 CONTENT_ROOT/riddles/**/*.md（除 索引.md）→ site/riddles/
-  2. 从 CONTENT_ROOT/data/riddles/riddles.json 生成索引、字谜清单、A4 打印版与 catalog.json
+  2. 从 CONTENT_ROOT/data/riddles.json 生成索引、字谜清单、A4 打印版与 catalog.json
 
 分站单向读内容仓，不读其他分站；按需取字段。产物可复算。
 
 用法：
-    CONTENT_ROOT=../k12-chinese-poetry python tools/build-site.py
+    CONTENT_ROOT=../chinese-character-riddle python tools/build-site.py
     python tools/build-site.py --selftest
 """
 
@@ -28,12 +28,12 @@ SITE = Path(__file__).resolve().parent.parent / 'site'
 
 
 def _content_root():
-    return Path(os.environ.get('CONTENT_ROOT') or Path(__file__).resolve().parent.parent.parent / 'k12-chinese-poetry')
+    return Path(os.environ.get('CONTENT_ROOT') or Path(__file__).resolve().parent.parent.parent / 'chinese-character-riddle')
 
 
 def render_index(riddles):
     lines = ['# 字谜索引', '',
-             '> 由 `tools/build-site.py` 从内容仓 `data/riddles/riddles.json` 生成，共 %d 篇。' % len(riddles), '',
+             '> 由 `tools/build-site.py` 从内容仓 `data/riddles.json` 生成，共 %d 篇。' % len(riddles), '',
              '按谜种分组，组内按难度排序。',
              '',
              '[打开字谜清单](/list) · [打开 A4 打印版](/print)']
@@ -106,13 +106,14 @@ def render_print(riddles, content_root):
 
 def build(content_root, site_dir):
     riddles_src = content_root / 'riddles'
-    data_json = content_root / 'data' / 'riddles' / 'riddles.json'
+    data_json = content_root / 'data' / 'riddles.json'
     out_riddles = site_dir / 'riddles'
     out_public = site_dir / 'public'
 
-    payload = {}
-    if data_json.exists():
-        payload = json.loads(data_json.read_text(encoding='utf-8'))
+    # 缺数据必须炸，不能静默产出 0 篇的索引/清单/打印版（2026-12-12 换真源时踩过）
+    if not data_json.exists():
+        raise SystemExit('找不到内容仓数据 %s；先跑内容仓构建或检查 CONTENT_ROOT' % data_json)
+    payload = json.loads(data_json.read_text(encoding='utf-8'))
 
     if out_riddles.exists():
         shutil.rmtree(out_riddles)
@@ -153,8 +154,8 @@ def selftest():
             '---\nid: t\ntitle: 山上还有山\nanswer: 出\nanswer_len: 1\ntype: 增损\n'
             'difficulty: 1\nauthor: 佚名\nera: 清\nsource: S1\nlicense: public-domain\n'
             'copyright: { text: public-domain, annotations: cc-by-4.0 }\n---\n\n# 山上还有山\n\n**谜面**：山上还有山\n**谜底**：出\n\n## 解析\n两山相叠。\n', encoding='utf-8')
-        (content / 'data' / 'riddles').mkdir(parents=True)
-        (content / 'data' / 'riddles' / 'riddles.json').write_text(json.dumps({
+        (content / 'data').mkdir(parents=True)
+        (content / 'data' / 'riddles.json').write_text(json.dumps({
             'version': 1, 'count': 1, 'types': {'增损': 1},
             'riddles': [{'id': 't', 'title': '山上还有山', 'answer': '出', 'answer_len': 1,
                          'type': '增损', 'difficulty': 1, 'author': '佚名', 'era': '清', 'source': 'S1',
