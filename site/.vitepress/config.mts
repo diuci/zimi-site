@@ -89,6 +89,7 @@ export default defineConfig({
         items: [
           { text: '索引', link: '/riddles/索引' },
           { text: '字谜清单', link: '/list' },
+          { text: '灯谜专题', link: '/lamp/' },
           { text: '打印版', link: '/print' },
           { text: '指南', link: '/guide' },
         ],

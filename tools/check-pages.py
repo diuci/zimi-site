@@ -39,6 +39,19 @@ def check_dir(site_dir):
                 content = (m2.group(1) if m2 else '').strip()
             if not content:
                 failures.append('%s：%s 段为空（空正文）' % (p.relative_to(site_dir).as_posix(), label))
+    lamp = site_dir / 'lamp'
+    if not lamp.exists() or not (lamp / 'index.md').exists():
+        failures.append('site/lamp/ 不存在或缺 index.md（没跑 build-site.py？）')
+    else:
+        details = sorted(x for x in lamp.glob('*.md') if x.name != 'index.md')
+        if len(details) < 50:
+            failures.append('site/lamp/ 灯谜详情不足 50 条：%d' % len(details))
+        for p in details:
+            text = p.read_text(encoding='utf-8')
+            for label in ('谜面', '谜底', '解析'):
+                m = re.search(r'\*\*%s\*\*\s*[：:]\s*(.+)' % label, text) if label != '解析' else re.search(r'##\s*解析\s*\n(.+)', text)
+                if not (m and m.group(1).strip()):
+                    failures.append('lamp/%s：%s 段为空' % (p.name, label))
     return failures
 
 
