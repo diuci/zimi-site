@@ -2566,8 +2566,8 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-12-11",
-    "added": 9,
+    "through": "2026-12-16",
+    "added": 5,
     "days": [
       {
         "day": "2026-10-19",
@@ -2784,6 +2784,26 @@
       {
         "day": "2026-12-11",
         "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-12-12",
+        "id": "qishier-xiaoshi"
+      },
+      {
+        "day": "2026-12-13",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-12-14",
+        "id": "rifu-yiri"
+      },
+      {
+        "day": "2026-12-15",
+        "id": "si-yuan-gong-jiao-er-she-zhi"
+      },
+      {
+        "day": "2026-12-16",
+        "id": "zhulan-dashui"
       }
     ],
     "ghosts": {}

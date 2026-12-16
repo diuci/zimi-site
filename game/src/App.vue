@@ -28,7 +28,7 @@ onMounted(() => {
   <SiteHeader current-site="zimi" />
   <div class="app">
     <header class="hdr">
-      <h1>猜谜</h1>
+      <h1>猜字谜</h1>
       <p class="sub">拆一个字，懂一个字</p>
     </header>
 
