@@ -75,7 +75,18 @@ function check() {
       const html = fs.readFileSync(book, 'utf8')
       for (const needle of ['rel="canonical" href="https://zimi.diuci.com/book/"', 'application/ld+json', '<h1', 'dc-tabbar']) if (!html.includes(needle)) problems.push('VitePress 首页缺少 ' + needle)
     }
-    if (!fs.existsSync(path.join(dist, 'book/sitemap.xml'))) problems.push('缺少 VitePress book/sitemap.xml')
+    const bookSitemap = path.join(dist, 'book/sitemap.xml')
+    if (!fs.existsSync(bookSitemap)) problems.push('缺少 VitePress book/sitemap.xml')
+    else {
+      const xml = fs.readFileSync(bookSitemap, 'utf8')
+      const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
+      if (locs.length < 350) problems.push(`谜书 sitemap 条数偏少：${locs.length}`)
+      const badLocs = locs.filter(loc => !loc.startsWith('https://zimi.diuci.com/book/') || loc.endsWith('.html'))
+      if (badLocs.length) problems.push(`谜书 sitemap 仍含 ${badLocs.length} 条非 /book/ 或无后缀 canonical 地址（例：${badLocs[0]}）`)
+      for (const need of ['https://zimi.diuci.com/book/', 'https://zimi.diuci.com/book/lamp/', 'https://zimi.diuci.com/book/lamp/ld-001']) {
+        if (!locs.includes(need)) problems.push('谜书 sitemap 缺少 ' + need)
+      }
+    }
   }
   if (problems.length) throw new Error(problems.join('\n'))
   console.log('[ok] check-seo：完整静态首页、meta/JSON-LD、robots、sitemap 均通过')

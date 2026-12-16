@@ -44,4 +44,23 @@ const rootNotFound = path.join(DIST, '404.html')
 fs.copyFileSync(path.join(DIST, 'book/404.html'), rootNotFound)
 finalize(path.join(DIST, 'book/index.html'), path.join(DIST, 'book/404.html'), '/book/', '这则字谜还没收好', '链接可能写错了，或者内容已经搬家。')
 finalize(path.join(DIST, 'index.html'), rootNotFound, '/', '这页还没收好', '链接可能写错了，或者内容已经搬家。')
+// VitePress sitemap 不带 base=/book/ 且保留 .html；这里统一改写成真实 canonical 路径（/book/...，无 .html），避免整张站点地图 404。
+const siblingSitemap = path.join(DIST, 'book/sitemap.xml')
+if (fs.existsSync(siblingSitemap)) {
+  const xml = fs.readFileSync(siblingSitemap, 'utf8')
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
+  const fixed = locs.map(loc => {
+    const u = new URL(loc)
+    let p = u.pathname
+    if (p.endsWith('/index.html')) p = p.slice(0, -'index.html'.length)
+    else if (p.endsWith('.html')) p = p.slice(0, -'.html'.length)
+    if (p.endsWith('/index')) p = p.slice(0, -'index'.length)
+    if (!p.startsWith('/book/') && p !== '/book') p = '/book' + (p.startsWith('/') ? p : '/' + p)
+    if (p === '/book') p = '/book/'
+    return `https://zimi.diuci.com${p}`
+  })
+  const body = fixed.map(loc => `  <url><loc>${loc}</loc></url>`).join('\n')
+  fs.writeFileSync(siblingSitemap, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`)
+  console.log(`[zimi] 谜书 sitemap 已修正为 /book/ canonical 路径：${fixed.length} 条`)
+}
 console.log('[zimi] 根站与谜书 404 已注入统一顶栏与页脚')
