@@ -2,7 +2,7 @@
 layout: home
 hero:
   name: 谜库
-  text: 500 道字谜，成书于此
+  text: 1000 道字谜，成书于此
   tagline: 谜面、谜底、解析按谜种与难度交叉索引，可浏览、可搜索、可打印。
   actions:
     - theme: brand

@@ -5,7 +5,7 @@
   "description": "字谜分站（VitePress 静态页 + Vue 游戏端）· 内容来自 diuci/chinese-character-riddle",
   "type": "module",
   "scripts": {
-    "prebuild": "npm run check:core && npm run sync:core && python tools/build-site.py",
+    "prebuild": "npm run check:core && npm run sync:core && python tools/build-site.py && python tools/build-features.py",
     "dev": "npm run prebuild && node tools/seo.mjs && vitepress dev site",
     "dev:game": "npm run prebuild:game && node tools/seo.mjs && vite",
     "build": "node tools/seo.mjs && vitepress build site && node -e \"require('node:fs').rmSync('site/.vitepress/dist/assets',{recursive:true,force:true})\" && vite build && node tools/finalize-404.mjs && node tools/seo.mjs --check",
