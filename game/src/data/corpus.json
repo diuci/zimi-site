@@ -1,6 +1,6 @@
 {
   "contentVersion": 1,
-  "sourceSha256": "40bfaf7628c9835d763b5b658bf61ac53a6b8f7440924122315708e77e476bf3",
+  "sourceSha256": "4647e1372e50e79ba23d823b83ec574b4f0ffa9b4b2c3ec7714419e3426b5373",
   "count": 500,
   "types": {
     "会意": 74,
@@ -9401,7 +9401,7 @@
   "history": {
     "since": "2026-10-19",
     "through": "2026-12-17",
-    "added": 1,
+    "added": 0,
     "days": [
       {
         "day": "2026-10-19",
