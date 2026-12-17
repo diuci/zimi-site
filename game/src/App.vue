@@ -39,7 +39,7 @@ onMounted(() => {
       </template>
     </nav>
 
-    <main class="dc-page-in">
+    <main class="dc-page-in" id="main-content" tabindex="-1">
       <PlayView v-if="tab !== 'forge'" :key="tab" :mode="tab" />
       <ForgeView v-else />
     </main>

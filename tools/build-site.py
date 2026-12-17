@@ -66,7 +66,7 @@ def riddle_details(riddle, content_root):
 def render_list(riddles, content_root):
     lines = ['---', 'title: 字谜清单', '---', '', '# 字谜清单', '',
              '共 %d 篇，按谜种和难度排列。适合浏览、挑选和安排猜谜顺序。' % len(riddles), '',
-             '<div class="riddle-list-toolbar"><a href="/print">打开 A4 打印版 →</a></div>']
+             '<div class="riddle-list-toolbar"><a href="/book/print.html">打开 A4 打印版 →</a></div>']
     bytype = {}
     for r in riddles:
         bytype.setdefault(str(r.get('type') or '其他'), []).append(r)
@@ -77,7 +77,7 @@ def render_list(riddles, content_root):
             clue, _ = riddle_details(r, content_root)
             href = str(r.get('path') or '').replace('riddles/', '', 1)
             href = re.sub(r'\.md$', '', href)
-            lines.append('    <a class="riddle-list-item" href="/riddles/%s"><b>%s</b><span>难度 %d</span><em>%s</em></a>' % (
+            lines.append('    <a class="riddle-list-item" href="/book/riddles/%s.html"><b>%s</b><span>难度 %d</span><em>%s</em></a>' % (
                 esc(href), esc(r.get('title') or ''), r.get('difficulty') or 0, esc(clue)))
         lines += ['  </div>', '</section>']
     return '\n'.join(lines).rstrip() + '\n'
@@ -85,7 +85,7 @@ def render_list(riddles, content_root):
 
 def render_print(riddles, content_root):
     lines = ['---', 'title: 字谜打印版', '---', '',
-             '<div class="riddle-print-toolbar"><button type="button" onclick="window.print()">打印这一页</button><a href="/list">返回字谜清单</a></div>',
+             '<div class="riddle-print-toolbar"><button type="button" onclick="window.print()">打印这一页</button><a href="/book/list.html">返回字谜清单</a></div>',
              '<div class="riddle-print-document">',
              '  <header class="riddle-print-cover"><h1>字谜 · A4 打印版</h1><p>共 %d 篇。先猜谜面，答案与解析统一放在最后。</p></header>' % len(riddles)]
     ordered = sorted(riddles, key=lambda r: (str(r.get('type') or ''), r.get('difficulty') or 0, str(r.get('title') or '')))
@@ -135,7 +135,7 @@ def render_lamp_detail(it):
              str(it.get('explanation') or '').strip(), '',
              '## 出处', '',
              '作者：%s · 许可：%s' % (it.get('author') or '丢词大作战', it.get('license') or 'cc-by-4.0'), '',
-             '<div class="riddle-pager"><a href="/lamp/">← 全部灯谜</a><a href="/">去猜字谜 →</a></div>', '']
+             '<div class="riddle-pager"><a href="/book/lamp/">← 全部灯谜</a><a href="/">去猜字谜 →</a></div>', '']
     return '\n'.join(lines) + '\n'
 
 
@@ -165,6 +165,15 @@ def build(content_root, site_dir):
         shutil.copyfile(p, dest)
         copied += 1
 
+    # 让谜书首页文案随真源篇数同步，避免“98 道”这类旧数字写死在模板里
+    idx_path = site_dir / 'index.md'
+    if idx_path.exists():
+        idx_txt = idx_path.read_text(encoding='utf-8')
+        total = int(payload.get('count', 0) or len(payload.get('riddles', [])))
+        lo = int(payload.get('lampsCount', 0) or 0)
+        idx_txt = re.sub(r'(\n  text: ).*', r'\g<1>%d 道字谜，成书于此' % total, idx_txt, count=1)
+        idx_txt = re.sub(r'(\n  tagline: ).*', r'\g<1>谜面、谜底、解析按谜种与难度交叉索引，可浏览、可搜索、可打印。', idx_txt, count=1)
+        idx_path.write_text(idx_txt, encoding='utf-8')
     catalog = {
         'version': payload.get('version', 1),
         'count': payload.get('count', 0),

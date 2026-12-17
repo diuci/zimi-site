@@ -1,13 +1,13 @@
 {
   "contentVersion": 1,
-  "sourceSha256": "54232a683449daaa8424a8b18edab6b368abcf85bd7e84dab7c78887d92e23a2",
-  "count": 300,
+  "sourceSha256": "40bfaf7628c9835d763b5b658bf61ac53a6b8f7440924122315708e77e476bf3",
+  "count": 500,
   "types": {
-    "会意": 69,
+    "会意": 74,
     "典故": 2,
     "增损": 91,
     "当代": 1,
-    "拆字": 110,
+    "拆字": 305,
     "数字": 12,
     "方位": 1,
     "离合": 1,
@@ -960,6 +960,91 @@
       "source": "S4",
       "license": "cc-by-4.0",
       "jie": "「禾」加「日」，谷穗经日晒散出香气，会意为「香」。"
+    },
+    {
+      "id": "s6-196",
+      "title": "三块金子聚在一起",
+      "answer": "鑫",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "叠字",
+      "difficulty": 2,
+      "structure": null,
+      "tags": [
+        "会意",
+        "叠字"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "三个相同部件叠合在一起，表示「鑫」字，字形会意十分直观。属会意法。"
+    },
+    {
+      "id": "s6-197",
+      "title": "三滴水聚在一起",
+      "answer": "淼",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "叠字",
+      "difficulty": 2,
+      "structure": null,
+      "tags": [
+        "会意",
+        "叠字"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "三个相同部件叠合在一起，表示「淼」字，字形会意十分直观。属会意法。"
+    },
+    {
+      "id": "s6-198",
+      "title": "三把火聚在一起",
+      "answer": "焱",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "叠字",
+      "difficulty": 2,
+      "structure": null,
+      "tags": [
+        "会意",
+        "叠字"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "三个相同部件叠合在一起，表示「焱」字，字形会意十分直观。属会意法。"
+    },
+    {
+      "id": "s6-199",
+      "title": "三堆土聚在一起",
+      "answer": "垚",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "叠字",
+      "difficulty": 2,
+      "structure": null,
+      "tags": [
+        "会意",
+        "叠字"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "三个相同部件叠合在一起，表示「垚」字，字形会意十分直观。属会意法。"
+    },
+    {
+      "id": "s6-200",
+      "title": "三头牛聚在一起",
+      "answer": "犇",
+      "answer_len": 1,
+      "type": "会意",
+      "subtype": "叠字",
+      "difficulty": 2,
+      "structure": null,
+      "tags": [
+        "会意",
+        "叠字"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "三个相同部件叠合在一起，表示「犇」字，字形会意十分直观。属会意法。"
     },
     {
       "id": "simian-boutu-feng",
@@ -4106,6 +4191,3321 @@
       "jie": "「牛」字下面加一个「口」，就是「告」。"
     },
     {
+      "id": "s6-001",
+      "title": "又在左，又在右",
+      "answer": "双",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「又」放在左边、「又」放在右边，两部分合起来就是「双」字。属拆字法。"
+    },
+    {
+      "id": "s6-002",
+      "title": "月在左，月在右",
+      "answer": "朋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「月」放在左边、「月」放在右边，两部分合起来就是「朋」字。属拆字法。"
+    },
+    {
+      "id": "s6-003",
+      "title": "女在左，乃在右",
+      "answer": "奶",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「乃」放在右边，两部分合起来就是「奶」字。属拆字法。"
+    },
+    {
+      "id": "s6-004",
+      "title": "女在左，未在右",
+      "answer": "妹",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「未」放在右边，两部分合起来就是「妹」字。属拆字法。"
+    },
+    {
+      "id": "s6-005",
+      "title": "女在左，古在右",
+      "answer": "姑",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「古」放在右边，两部分合起来就是「姑」字。属拆字法。"
+    },
+    {
+      "id": "s6-006",
+      "title": "女在左，良在右",
+      "answer": "娘",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「良」放在右边，两部分合起来就是「娘」字。属拆字法。"
+    },
+    {
+      "id": "s6-007",
+      "title": "女在左，少在右",
+      "answer": "妙",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「少」放在右边，两部分合起来就是「妙」字。属拆字法。"
+    },
+    {
+      "id": "s6-008",
+      "title": "女在左，也在右",
+      "answer": "她",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「女」放在左边、「也」放在右边，两部分合起来就是「她」字。属拆字法。"
+    },
+    {
+      "id": "s6-009",
+      "title": "木在左，公在右",
+      "answer": "松",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「公」放在右边，两部分合起来就是「松」字。属拆字法。"
+    },
+    {
+      "id": "s6-010",
+      "title": "木在左，反在右",
+      "answer": "板",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「反」放在右边，两部分合起来就是「板」字。属拆字法。"
+    },
+    {
+      "id": "s6-011",
+      "title": "木在左，寸在右",
+      "answer": "村",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「寸」放在右边，两部分合起来就是「村」字。属拆字法。"
+    },
+    {
+      "id": "s6-012",
+      "title": "木在左，圭在右",
+      "answer": "桂",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「圭」放在右边，两部分合起来就是「桂」字。属拆字法。"
+    },
+    {
+      "id": "s6-013",
+      "title": "木在左，及在右",
+      "answer": "极",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「及」放在右边，两部分合起来就是「极」字。属拆字法。"
+    },
+    {
+      "id": "s6-014",
+      "title": "木在左，交在右",
+      "answer": "校",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「交」放在右边，两部分合起来就是「校」字。属拆字法。"
+    },
+    {
+      "id": "s6-015",
+      "title": "木在左，羊在右",
+      "answer": "样",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「羊」放在右边，两部分合起来就是「样」字。属拆字法。"
+    },
+    {
+      "id": "s6-016",
+      "title": "木在左，票在右",
+      "answer": "标",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「木」放在左边、「票」放在右边，两部分合起来就是「标」字。属拆字法。"
+    },
+    {
+      "id": "s6-017",
+      "title": "三点水在左，胡在右",
+      "answer": "湖",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「胡」放在右边，两部分合起来就是「湖」字。属拆字法。"
+    },
+    {
+      "id": "s6-018",
+      "title": "三点水在左，由在右",
+      "answer": "油",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「由」放在右边，两部分合起来就是「油」字。属拆字法。"
+    },
+    {
+      "id": "s6-019",
+      "title": "三点水在左，良在右",
+      "answer": "浪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「良」放在右边，两部分合起来就是「浪」字。属拆字法。"
+    },
+    {
+      "id": "s6-020",
+      "title": "三点水在左，日子在右",
+      "answer": "汨",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「日子」放在右边，两部分合起来就是「汨」字。属拆字法。"
+    },
+    {
+      "id": "s6-021",
+      "title": "三点水在左，王在右",
+      "answer": "汪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「王」放在右边，两部分合起来就是「汪」字。属拆字法。"
+    },
+    {
+      "id": "s6-022",
+      "title": "三点水在左，丁在右",
+      "answer": "汀",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「三点水」放在左边、「丁」放在右边，两部分合起来就是「汀」字。属拆字法。"
+    },
+    {
+      "id": "s6-023",
+      "title": "单人旁在左，本在右",
+      "answer": "体",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「本」放在右边，两部分合起来就是「体」字。属拆字法。"
+    },
+    {
+      "id": "s6-024",
+      "title": "单人旁在左，立在右",
+      "answer": "位",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「立」放在右边，两部分合起来就是「位」字。属拆字法。"
+    },
+    {
+      "id": "s6-025",
+      "title": "单人旁在左，尔在右",
+      "answer": "你",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「尔」放在右边，两部分合起来就是「你」字。属拆字法。"
+    },
+    {
+      "id": "s6-026",
+      "title": "单人旁在左，牛在右",
+      "answer": "件",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「牛」放在右边，两部分合起来就是「件」字。属拆字法。"
+    },
+    {
+      "id": "s6-027",
+      "title": "单人旁在左，分在右",
+      "answer": "份",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「分」放在右边，两部分合起来就是「份」字。属拆字法。"
+    },
+    {
+      "id": "s6-028",
+      "title": "单人旁在左，二在右",
+      "answer": "仁",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「二」放在右边，两部分合起来就是「仁」字。属拆字法。"
+    },
+    {
+      "id": "s6-029",
+      "title": "单人旁在左，可在右",
+      "answer": "何",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「可」放在右边，两部分合起来就是「何」字。属拆字法。"
+    },
+    {
+      "id": "s6-030",
+      "title": "单人旁在左，乍在右",
+      "answer": "作",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「乍」放在右边，两部分合起来就是「作」字。属拆字法。"
+    },
+    {
+      "id": "s6-031",
+      "title": "单人旁在左，故在右",
+      "answer": "做",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「故」放在右边，两部分合起来就是「做」字。属拆字法。"
+    },
+    {
+      "id": "s6-032",
+      "title": "单人旁在左，专在右",
+      "answer": "传",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「单人旁」放在左边、「专」放在右边，两部分合起来就是「传」字。属拆字法。"
+    },
+    {
+      "id": "s6-033",
+      "title": "绞丝旁在左，工在右",
+      "answer": "红",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「工」放在右边，两部分合起来就是「红」字。属拆字法。"
+    },
+    {
+      "id": "s6-034",
+      "title": "绞丝旁在左，冬在右",
+      "answer": "终",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「冬」放在右边，两部分合起来就是「终」字。属拆字法。"
+    },
+    {
+      "id": "s6-035",
+      "title": "绞丝旁在左，吉在右",
+      "answer": "结",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「吉」放在右边，两部分合起来就是「结」字。属拆字法。"
+    },
+    {
+      "id": "s6-036",
+      "title": "绞丝旁在左，氏在右",
+      "answer": "纸",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「氏」放在右边，两部分合起来就是「纸」字。属拆字法。"
+    },
+    {
+      "id": "s6-037",
+      "title": "绞丝旁在左，分在右",
+      "answer": "纷",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「分」放在右边，两部分合起来就是「纷」字。属拆字法。"
+    },
+    {
+      "id": "s6-038",
+      "title": "绞丝旁在左，已在右",
+      "answer": "纪",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「绞丝旁」放在左边、「已」放在右边，两部分合起来就是「纪」字。属拆字法。"
+    },
+    {
+      "id": "s6-039",
+      "title": "言字旁在左，十在右",
+      "answer": "计",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「十」放在右边，两部分合起来就是「计」字。属拆字法。"
+    },
+    {
+      "id": "s6-040",
+      "title": "言字旁在左，己在右",
+      "answer": "记",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「己」放在右边，两部分合起来就是「记」字。属拆字法。"
+    },
+    {
+      "id": "s6-041",
+      "title": "言字旁在左，仑在右",
+      "answer": "论",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「仑」放在右边，两部分合起来就是「论」字。属拆字法。"
+    },
+    {
+      "id": "s6-042",
+      "title": "言字旁在左，者在右",
+      "answer": "诸",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「者」放在右边，两部分合起来就是「诸」字。属拆字法。"
+    },
+    {
+      "id": "s6-043",
+      "title": "言字旁在左，舌在右",
+      "answer": "话",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「舌」放在右边，两部分合起来就是「话」字。属拆字法。"
+    },
+    {
+      "id": "s6-044",
+      "title": "言字旁在左，卖在右",
+      "answer": "读",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「卖」放在右边，两部分合起来就是「读」字。属拆字法。"
+    },
+    {
+      "id": "s6-045",
+      "title": "言字旁在左，兑在右",
+      "answer": "说",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「兑」放在右边，两部分合起来就是「说」字。属拆字法。"
+    },
+    {
+      "id": "s6-046",
+      "title": "言字旁在左，式在右",
+      "answer": "试",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「式」放在右边，两部分合起来就是「试」字。属拆字法。"
+    },
+    {
+      "id": "s6-047",
+      "title": "言字旁在左，正在右",
+      "answer": "证",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「言字旁」放在左边、「正」放在右边，两部分合起来就是「证」字。属拆字法。"
+    },
+    {
+      "id": "s6-048",
+      "title": "口字旁在左，牙在右",
+      "answer": "呀",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「牙」放在右边，两部分合起来就是「呀」字。属拆字法。"
+    },
+    {
+      "id": "s6-049",
+      "title": "口字旁在左，马在右",
+      "answer": "吗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「马」放在右边，两部分合起来就是「吗」字。属拆字法。"
+    },
+    {
+      "id": "s6-050",
+      "title": "口字旁在左，巴在右",
+      "answer": "吧",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「巴」放在右边，两部分合起来就是「吧」字。属拆字法。"
+    },
+    {
+      "id": "s6-051",
+      "title": "口字旁在左，力在右",
+      "answer": "加",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「力」放在右边，两部分合起来就是「加」字。属拆字法。"
+    },
+    {
+      "id": "s6-052",
+      "title": "口字旁在左，斤在右",
+      "answer": "听",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「斤」放在右边，两部分合起来就是「听」字。属拆字法。"
+    },
+    {
+      "id": "s6-053",
+      "title": "口字旁在左，昌在右",
+      "answer": "唱",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「昌」放在右边，两部分合起来就是「唱」字。属拆字法。"
+    },
+    {
+      "id": "s6-054",
+      "title": "口字旁在左，未在右",
+      "answer": "味",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「未」放在右边，两部分合起来就是「味」字。属拆字法。"
+    },
+    {
+      "id": "s6-055",
+      "title": "口字旁在左，可在右",
+      "answer": "呵",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「可」放在右边，两部分合起来就是「呵」字。属拆字法。"
+    },
+    {
+      "id": "s6-056",
+      "title": "口字旁在左，合在右",
+      "answer": "哈",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「合」放在右边，两部分合起来就是「哈」字。属拆字法。"
+    },
+    {
+      "id": "s6-057",
+      "title": "口字旁在左，拉在右",
+      "answer": "啦",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「口字旁」放在左边、「拉」放在右边，两部分合起来就是「啦」字。属拆字法。"
+    },
+    {
+      "id": "s6-058",
+      "title": "提手旁在左，白在右",
+      "answer": "拍",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「白」放在右边，两部分合起来就是「拍」字。属拆字法。"
+    },
+    {
+      "id": "s6-059",
+      "title": "提手旁在左，亢在右",
+      "answer": "抗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「亢」放在右边，两部分合起来就是「抗」字。属拆字法。"
+    },
+    {
+      "id": "s6-060",
+      "title": "提手旁在左，斤在右",
+      "answer": "折",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「斤」放在右边，两部分合起来就是「折」字。属拆字法。"
+    },
+    {
+      "id": "s6-061",
+      "title": "提手旁在左，立在右",
+      "answer": "拉",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「立」放在右边，两部分合起来就是「拉」字。属拆字法。"
+    },
+    {
+      "id": "s6-062",
+      "title": "提手旁在左，召在右",
+      "answer": "招",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「召」放在右边，两部分合起来就是「招」字。属拆字法。"
+    },
+    {
+      "id": "s6-063",
+      "title": "提手旁在左，由在右",
+      "answer": "抽",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「由」放在右边，两部分合起来就是「抽」字。属拆字法。"
+    },
+    {
+      "id": "s6-064",
+      "title": "提手旁在左，台在右",
+      "answer": "抬",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「台」放在右边，两部分合起来就是「抬」字。属拆字法。"
+    },
+    {
+      "id": "s6-065",
+      "title": "提手旁在左，旨在右",
+      "answer": "指",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「旨」放在右边，两部分合起来就是「指」字。属拆字法。"
+    },
+    {
+      "id": "s6-066",
+      "title": "提手旁在左，另在右",
+      "answer": "拐",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「另」放在右边，两部分合起来就是「拐」字。属拆字法。"
+    },
+    {
+      "id": "s6-067",
+      "title": "提手旁在左，甫在右",
+      "answer": "捕",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「甫」放在右边，两部分合起来就是「捕」字。属拆字法。"
+    },
+    {
+      "id": "s6-068",
+      "title": "提手旁在左，高在右",
+      "answer": "搞",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提手旁」放在左边、「高」放在右边，两部分合起来就是「搞」字。属拆字法。"
+    },
+    {
+      "id": "s6-069",
+      "title": "竖心旁在左，亡在右",
+      "answer": "忙",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「亡」放在右边，两部分合起来就是「忙」字。属拆字法。"
+    },
+    {
+      "id": "s6-070",
+      "title": "竖心旁在左，昔在右",
+      "answer": "惜",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「昔」放在右边，两部分合起来就是「惜」字。属拆字法。"
+    },
+    {
+      "id": "s6-071",
+      "title": "竖心旁在左，白在右",
+      "answer": "怕",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「白」放在右边，两部分合起来就是「怕」字。属拆字法。"
+    },
+    {
+      "id": "s6-072",
+      "title": "竖心旁在左，生在右",
+      "answer": "性",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「生」放在右边，两部分合起来就是「性」字。属拆字法。"
+    },
+    {
+      "id": "s6-073",
+      "title": "竖心旁在左，共在右",
+      "answer": "恭",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「共」放在右边，两部分合起来就是「恭」字。属拆字法。"
+    },
+    {
+      "id": "s6-074",
+      "title": "竖心旁在左，良在右",
+      "answer": "恨",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「良」放在右边，两部分合起来就是「恨」字。属拆字法。"
+    },
+    {
+      "id": "s6-075",
+      "title": "竖心旁在左，台在右",
+      "answer": "怡",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竖心旁」放在左边、「台」放在右边，两部分合起来就是「怡」字。属拆字法。"
+    },
+    {
+      "id": "s6-076",
+      "title": "目字旁在左，艮在右",
+      "answer": "眼",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「目字旁」放在左边、「艮」放在右边，两部分合起来就是「眼」字。属拆字法。"
+    },
+    {
+      "id": "s6-077",
+      "title": "目字旁在左，分在右",
+      "answer": "盼",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「目字旁」放在左边、「分」放在右边，两部分合起来就是「盼」字。属拆字法。"
+    },
+    {
+      "id": "s6-078",
+      "title": "目字旁在左，民在右",
+      "answer": "眠",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「目字旁」放在左边、「民」放在右边，两部分合起来就是「眠」字。属拆字法。"
+    },
+    {
+      "id": "s6-079",
+      "title": "目字旁在左，兆在右",
+      "answer": "眺",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「目字旁」放在左边、「兆」放在右边，两部分合起来就是「眺」字。属拆字法。"
+    },
+    {
+      "id": "s6-080",
+      "title": "足字旁在左，兆在右",
+      "answer": "跳",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「足字旁」放在左边、「兆」放在右边，两部分合起来就是「跳」字。属拆字法。"
+    },
+    {
+      "id": "s6-081",
+      "title": "足字旁在左，各在右",
+      "answer": "路",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「足字旁」放在左边、「各」放在右边，两部分合起来就是「路」字。属拆字法。"
+    },
+    {
+      "id": "s6-082",
+      "title": "足字旁在左，止在右",
+      "answer": "趾",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「足字旁」放在左边、「止」放在右边，两部分合起来就是「趾」字。属拆字法。"
+    },
+    {
+      "id": "s6-083",
+      "title": "足字旁在左，拜在右",
+      "answer": "跛",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「足字旁」放在左边、「拜」放在右边，两部分合起来就是「跛」字。属拆字法。"
+    },
+    {
+      "id": "s6-084",
+      "title": "王字旁在左，里在右",
+      "answer": "理",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「里」放在右边，两部分合起来就是「理」字。属拆字法。"
+    },
+    {
+      "id": "s6-085",
+      "title": "王字旁在左，见在右",
+      "answer": "现",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「见」放在右边，两部分合起来就是「现」字。属拆字法。"
+    },
+    {
+      "id": "s6-086",
+      "title": "王字旁在左，求在右",
+      "answer": "球",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「求」放在右边，两部分合起来就是「球」字。属拆字法。"
+    },
+    {
+      "id": "s6-087",
+      "title": "王字旁在左，白在右",
+      "answer": "珀",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「白」放在右边，两部分合起来就是「珀」字。属拆字法。"
+    },
+    {
+      "id": "s6-088",
+      "title": "王字旁在左，令在右",
+      "answer": "玲",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「令」放在右边，两部分合起来就是「玲」字。属拆字法。"
+    },
+    {
+      "id": "s6-089",
+      "title": "王字旁在左，皮在右",
+      "answer": "玻",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「皮」放在右边，两部分合起来就是「玻」字。属拆字法。"
+    },
+    {
+      "id": "s6-090",
+      "title": "王字旁在左，不在右",
+      "answer": "环",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「不」放在右边，两部分合起来就是「环」字。属拆字法。"
+    },
+    {
+      "id": "s6-091",
+      "title": "王字旁在左，元在右",
+      "answer": "玩",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「王字旁」放在左边、「元」放在右边，两部分合起来就是「玩」字。属拆字法。"
+    },
+    {
+      "id": "s6-092",
+      "title": "提土旁在左，成在右",
+      "answer": "城",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「成」放在右边，两部分合起来就是「城」字。属拆字法。"
+    },
+    {
+      "id": "s6-093",
+      "title": "提土旁在左，方在右",
+      "answer": "坊",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「方」放在右边，两部分合起来就是「坊」字。属拆字法。"
+    },
+    {
+      "id": "s6-094",
+      "title": "提土旁在左，亢在右",
+      "answer": "坑",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「亢」放在右边，两部分合起来就是「坑」字。属拆字法。"
+    },
+    {
+      "id": "s6-095",
+      "title": "提土旁在左，不在右",
+      "answer": "坏",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「不」放在右边，两部分合起来就是「坏」字。属拆字法。"
+    },
+    {
+      "id": "s6-096",
+      "title": "提土旁在左，寺在右",
+      "answer": "持",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「寺」放在右边，两部分合起来就是「持」字。属拆字法。"
+    },
+    {
+      "id": "s6-097",
+      "title": "提土旁在左，共在右",
+      "answer": "拱",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「提土旁」放在左边、「共」放在右边，两部分合起来就是「拱」字。属拆字法。"
+    },
+    {
+      "id": "s6-098",
+      "title": "石字旁在左，皮在右",
+      "answer": "破",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「石字旁」放在左边、「皮」放在右边，两部分合起来就是「破」字。属拆字法。"
+    },
+    {
+      "id": "s6-099",
+      "title": "石字旁在左，更在右",
+      "answer": "硬",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「石字旁」放在左边、「更」放在右边，两部分合起来就是「硬」字。属拆字法。"
+    },
+    {
+      "id": "s6-100",
+      "title": "石字旁在左，马在右",
+      "answer": "码",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「石字旁」放在左边、「马」放在右边，两部分合起来就是「码」字。属拆字法。"
+    },
+    {
+      "id": "s6-101",
+      "title": "禾木旁在左，只在右",
+      "answer": "积",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「禾木旁」放在左边、「只」放在右边，两部分合起来就是「积」字。属拆字法。"
+    },
+    {
+      "id": "s6-102",
+      "title": "禾木旁在左，少在右",
+      "answer": "秒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「禾木旁」放在左边、「少」放在右边，两部分合起来就是「秒」字。属拆字法。"
+    },
+    {
+      "id": "s6-103",
+      "title": "禾木旁在左，斗在右",
+      "answer": "科",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「禾木旁」放在左边、「斗」放在右边，两部分合起来就是「科」字。属拆字法。"
+    },
+    {
+      "id": "s6-104",
+      "title": "禾木旁在左，呈在右",
+      "answer": "程",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「禾木旁」放在左边、「呈」放在右边，两部分合起来就是「程」字。属拆字法。"
+    },
+    {
+      "id": "s6-105",
+      "title": "禾木旁在左，兑在右",
+      "answer": "税",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「禾木旁」放在左边、「兑」放在右边，两部分合起来就是「税」字。属拆字法。"
+    },
+    {
+      "id": "s6-106",
+      "title": "米字旁在左，青在右",
+      "answer": "精",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「青」放在右边，两部分合起来就是「精」字。属拆字法。"
+    },
+    {
+      "id": "s6-107",
+      "title": "米字旁在左，分在右",
+      "answer": "粉",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「分」放在右边，两部分合起来就是「粉」字。属拆字法。"
+    },
+    {
+      "id": "s6-108",
+      "title": "米字旁在左，羔在右",
+      "answer": "糕",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「羔」放在右边，两部分合起来就是「糕」字。属拆字法。"
+    },
+    {
+      "id": "s6-109",
+      "title": "米字旁在左，唐在右",
+      "answer": "糖",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「唐」放在右边，两部分合起来就是「糖」字。属拆字法。"
+    },
+    {
+      "id": "s6-110",
+      "title": "米字旁在左，立在右",
+      "answer": "粒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「立」放在右边，两部分合起来就是「粒」字。属拆字法。"
+    },
+    {
+      "id": "s6-111",
+      "title": "米字旁在左，且在右",
+      "answer": "粗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「米字旁」放在左边、「且」放在右边，两部分合起来就是「粗」字。属拆字法。"
+    },
+    {
+      "id": "s6-112",
+      "title": "竹字头在左，毛在右",
+      "answer": "笔",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竹字头」放在左边、「毛」放在右边，两部分合起来就是「笔」字。属拆字法。"
+    },
+    {
+      "id": "s6-113",
+      "title": "竹字头在左，干在右",
+      "answer": "竿",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竹字头」放在左边、「干」放在右边，两部分合起来就是「竿」字。属拆字法。"
+    },
+    {
+      "id": "s6-114",
+      "title": "竹字头在左，龙在右",
+      "answer": "笼",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竹字头」放在左边、「龙」放在右边，两部分合起来就是「笼」字。属拆字法。"
+    },
+    {
+      "id": "s6-115",
+      "title": "竹字头在左，官在右",
+      "answer": "管",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竹字头」放在左边、「官」放在右边，两部分合起来就是「管」字。属拆字法。"
+    },
+    {
+      "id": "s6-116",
+      "title": "竹字头在左，同在右",
+      "answer": "筒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「竹字头」放在左边、「同」放在右边，两部分合起来就是「筒」字。属拆字法。"
+    },
+    {
+      "id": "s6-117",
+      "title": "车字旁在左，仑在右",
+      "answer": "轮",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「车字旁」放在左边、「仑」放在右边，两部分合起来就是「轮」字。属拆字法。"
+    },
+    {
+      "id": "s6-118",
+      "title": "车字旁在左，欠在右",
+      "answer": "软",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「车字旁」放在左边、「欠」放在右边，两部分合起来就是「软」字。属拆字法。"
+    },
+    {
+      "id": "s6-119",
+      "title": "车字旁在左，由在右",
+      "answer": "轴",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「车字旁」放在左边、「由」放在右边，两部分合起来就是「轴」字。属拆字法。"
+    },
+    {
+      "id": "s6-120",
+      "title": "车字旁在左，两在右",
+      "answer": "辆",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「车字旁」放在左边、「两」放在右边，两部分合起来就是「辆」字。属拆字法。"
+    },
+    {
+      "id": "s6-121",
+      "title": "车字旁在左，交在右",
+      "answer": "较",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「车字旁」放在左边、「交」放在右边，两部分合起来就是「较」字。属拆字法。"
+    },
+    {
+      "id": "s6-122",
+      "title": "马字旁在左，区在右",
+      "answer": "驱",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「马字旁」放在左边、「区」放在右边，两部分合起来就是「驱」字。属拆字法。"
+    },
+    {
+      "id": "s6-123",
+      "title": "马字旁在左，各在右",
+      "answer": "骆",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「马字旁」放在左边、「各」放在右边，两部分合起来就是「骆」字。属拆字法。"
+    },
+    {
+      "id": "s6-124",
+      "title": "马字旁在左，它在右",
+      "answer": "驼",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「马字旁」放在左边、「它」放在右边，两部分合起来就是「驼」字。属拆字法。"
+    },
+    {
+      "id": "s6-125",
+      "title": "马字旁在左，交在右",
+      "answer": "驳",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "左右",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "左右"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "把「马字旁」放在左边、「交」放在右边，两部分合起来就是「驳」字。属拆字法。"
+    },
+    {
+      "id": "s6-126",
+      "title": "口在上，天在下",
+      "answer": "吞",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「口」，下面是「天」，上下相合就是「吞」字。属拆字法。"
+    },
+    {
+      "id": "s6-127",
+      "title": "田在上，力在下",
+      "answer": "男",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「田」，下面是「力」，上下相合就是「男」字。属拆字法。"
+    },
+    {
+      "id": "s6-128",
+      "title": "小在上，大在下",
+      "answer": "尖",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「小」，下面是「大」，上下相合就是「尖」字。属拆字法。"
+    },
+    {
+      "id": "s6-129",
+      "title": "小在上，土在下",
+      "answer": "尘",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「小」，下面是「土」，上下相合就是「尘」字。属拆字法。"
+    },
+    {
+      "id": "s6-130",
+      "title": "音在上，心在下",
+      "answer": "意",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「音」，下面是「心」，上下相合就是「意」字。属拆字法。"
+    },
+    {
+      "id": "s6-131",
+      "title": "今在上，心在下",
+      "answer": "念",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「今」，下面是「心」，上下相合就是「念」字。属拆字法。"
+    },
+    {
+      "id": "s6-132",
+      "title": "亡在上，心在下",
+      "answer": "忘",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「亡」，下面是「心」，上下相合就是「忘」字。属拆字法。"
+    },
+    {
+      "id": "s6-133",
+      "title": "士在上，心在下",
+      "answer": "志",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「士」，下面是「心」，上下相合就是「志」字。属拆字法。"
+    },
+    {
+      "id": "s6-134",
+      "title": "草字头在上，方在下",
+      "answer": "芳",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「方」，上下相合就是「芳」字。属拆字法。"
+    },
+    {
+      "id": "s6-135",
+      "title": "草字头在上，牙在下",
+      "answer": "芽",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「牙」，上下相合就是「芽」字。属拆字法。"
+    },
+    {
+      "id": "s6-136",
+      "title": "草字头在上，古在下",
+      "answer": "苦",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「古」，上下相合就是「苦」字。属拆字法。"
+    },
+    {
+      "id": "s6-137",
+      "title": "草字头在上，平在下",
+      "answer": "苹",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「平」，上下相合就是「苹」字。属拆字法。"
+    },
+    {
+      "id": "s6-138",
+      "title": "草字头在上，分在下",
+      "answer": "芬",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「分」，上下相合就是「芬」字。属拆字法。"
+    },
+    {
+      "id": "s6-139",
+      "title": "草字头在上，连在下",
+      "answer": "莲",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「连」，上下相合就是「莲」字。属拆字法。"
+    },
+    {
+      "id": "s6-140",
+      "title": "草字头在上，相在下",
+      "answer": "霜",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「相」，上下相合就是「霜」字。属拆字法。"
+    },
+    {
+      "id": "s6-141",
+      "title": "宝盖头在上，子在下",
+      "answer": "字",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「子」，上下相合就是「字」字。属拆字法。"
+    },
+    {
+      "id": "s6-142",
+      "title": "宝盖头在上，木在下",
+      "answer": "宋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「木」，上下相合就是「宋」字。属拆字法。"
+    },
+    {
+      "id": "s6-143",
+      "title": "宝盖头在上，至在下",
+      "answer": "室",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「至」，上下相合就是「室」字。属拆字法。"
+    },
+    {
+      "id": "s6-144",
+      "title": "宝盖头在上，元在下",
+      "answer": "完",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「元」，上下相合就是「完」字。属拆字法。"
+    },
+    {
+      "id": "s6-145",
+      "title": "宝盖头在上，寸在下",
+      "answer": "守",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「寸」，上下相合就是「守」字。属拆字法。"
+    },
+    {
+      "id": "s6-146",
+      "title": "宝盖头在上，丁在下",
+      "answer": "宁",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「丁」，上下相合就是「宁」字。属拆字法。"
+    },
+    {
+      "id": "s6-147",
+      "title": "宝盖头在上，头在下",
+      "answer": "实",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「头」，上下相合就是「实」字。属拆字法。"
+    },
+    {
+      "id": "s6-148",
+      "title": "宝盖头在上，火在下",
+      "answer": "灾",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「宝盖头」，下面是「火」，上下相合就是「灾」字。属拆字法。"
+    },
+    {
+      "id": "s6-149",
+      "title": "广字头在上，木在下",
+      "answer": "床",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「广字头」，下面是「木」，上下相合就是「床」字。属拆字法。"
+    },
+    {
+      "id": "s6-150",
+      "title": "广字头在上，大在下",
+      "answer": "庆",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「广字头」，下面是「大」，上下相合就是「庆」字。属拆字法。"
+    },
+    {
+      "id": "s6-151",
+      "title": "广字头在上，土在下",
+      "answer": "庄",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「广字头」，下面是「土」，上下相合就是「庄」字。属拆字法。"
+    },
+    {
+      "id": "s6-152",
+      "title": "广字头在上，占在下",
+      "answer": "店",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「广字头」，下面是「占」，上下相合就是「店」字。属拆字法。"
+    },
+    {
+      "id": "s6-153",
+      "title": "广字头在上，由在下",
+      "answer": "庙",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「广字头」，下面是「由」，上下相合就是「庙」字。属拆字法。"
+    },
+    {
+      "id": "s6-154",
+      "title": "日在上，生在下",
+      "answer": "星",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「日」，下面是「生」，上下相合就是「星」字。属拆字法。"
+    },
+    {
+      "id": "s6-155",
+      "title": "日在上，京在下",
+      "answer": "景",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「日」，下面是「京」，上下相合就是「景」字。属拆字法。"
+    },
+    {
+      "id": "s6-156",
+      "title": "日在上，光在下",
+      "answer": "晃",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「日」，下面是「光」，上下相合就是「晃」字。属拆字法。"
+    },
+    {
+      "id": "s6-157",
+      "title": "日在上，安在下",
+      "answer": "晏",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「日」，下面是「安」，上下相合就是「晏」字。属拆字法。"
+    },
+    {
+      "id": "s6-158",
+      "title": "雨在上，路在下",
+      "answer": "露",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「雨」，下面是「路」，上下相合就是「露」字。属拆字法。"
+    },
+    {
+      "id": "s6-159",
+      "title": "雨在上，务在下",
+      "answer": "雾",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「雨」，下面是「务」，上下相合就是「雾」字。属拆字法。"
+    },
+    {
+      "id": "s6-160",
+      "title": "雨在上，每在下",
+      "answer": "霉",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「雨」，下面是「每」，上下相合就是「霉」字。属拆字法。"
+    },
+    {
+      "id": "s6-161",
+      "title": "雨在上，云在下",
+      "answer": "芸",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「雨」，下面是「云」，上下相合就是「芸」字。属拆字法。"
+    },
+    {
+      "id": "s6-162",
+      "title": "雨在上，辰在下",
+      "answer": "震",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「雨」，下面是「辰」，上下相合就是「震」字。属拆字法。"
+    },
+    {
+      "id": "s6-163",
+      "title": "山在上，石在下",
+      "answer": "岩",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「石」，上下相合就是「岩」字。属拆字法。"
+    },
+    {
+      "id": "s6-164",
+      "title": "山在上，高在下",
+      "answer": "嵩",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「高」，上下相合就是「嵩」字。属拆字法。"
+    },
+    {
+      "id": "s6-165",
+      "title": "山在上，宗在下",
+      "answer": "崇",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「宗」，上下相合就是「崇」字。属拆字法。"
+    },
+    {
+      "id": "s6-166",
+      "title": "山在上，今在下",
+      "answer": "岑",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「今」，上下相合就是「岑」字。属拆字法。"
+    },
+    {
+      "id": "s6-167",
+      "title": "山在上，灰在下",
+      "answer": "炭",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「灰」，上下相合就是「炭」字。属拆字法。"
+    },
+    {
+      "id": "s6-168",
+      "title": "山在上，冈在下",
+      "answer": "岗",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「山」，下面是「冈」，上下相合就是「岗」字。属拆字法。"
+    },
+    {
+      "id": "s6-169",
+      "title": "人在上，王在下",
+      "answer": "全",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「人」，下面是「王」，上下相合就是「全」字。属拆字法。"
+    },
+    {
+      "id": "s6-170",
+      "title": "八在上，人在下",
+      "answer": "谷",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「八」，下面是「人」，上下相合就是「谷」字。属拆字法。"
+    },
+    {
+      "id": "s6-171",
+      "title": "口在上，八在下",
+      "answer": "只",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「口」，下面是「八」，上下相合就是「只」字。属拆字法。"
+    },
+    {
+      "id": "s6-172",
+      "title": "口在上，力在下",
+      "answer": "另",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「口」，下面是「力」，上下相合就是「另」字。属拆字法。"
+    },
+    {
+      "id": "s6-173",
+      "title": "白在上，水在下",
+      "answer": "泉",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「白」，下面是「水」，上下相合就是「泉」字。属拆字法。"
+    },
+    {
+      "id": "s6-174",
+      "title": "木字底在上，子在下",
+      "answer": "李",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「木字底」，下面是「子」，上下相合就是「李」字。属拆字法。"
+    },
+    {
+      "id": "s6-175",
+      "title": "木字底在上，几在下",
+      "answer": "朵",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「木字底」，下面是「几」，上下相合就是「朵」字。属拆字法。"
+    },
+    {
+      "id": "s6-176",
+      "title": "土在上，里在下",
+      "answer": "埋",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「土」，下面是「里」，上下相合就是「埋」字。属拆字法。"
+    },
+    {
+      "id": "s6-177",
+      "title": "土在上，欠在下",
+      "answer": "坎",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「土」，下面是「欠」，上下相合就是「坎」字。属拆字法。"
+    },
+    {
+      "id": "s6-178",
+      "title": "女在上，生在下",
+      "answer": "姓",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「女」，下面是「生」，上下相合就是「姓」字。属拆字法。"
+    },
+    {
+      "id": "s6-179",
+      "title": "心在上，秋在下",
+      "answer": "愁",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「心」，下面是「秋」，上下相合就是「愁」字。属拆字法。"
+    },
+    {
+      "id": "s6-180",
+      "title": "心在上，奴在下",
+      "answer": "怒",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「心」，下面是「奴」，上下相合就是「怒」字。属拆字法。"
+    },
+    {
+      "id": "s6-181",
+      "title": "火在上，因在下",
+      "answer": "烟",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「火」，下面是「因」，上下相合就是「烟」字。属拆字法。"
+    },
+    {
+      "id": "s6-182",
+      "title": "火在上，火在下",
+      "answer": "炎",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「火」，下面是「火」，上下相合就是「炎」字。属拆字法。"
+    },
+    {
+      "id": "s6-183",
+      "title": "父在上，巴在下",
+      "answer": "爸",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「父」，下面是「巴」，上下相合就是「爸」字。属拆字法。"
+    },
+    {
+      "id": "s6-184",
+      "title": "父在上，多在下",
+      "answer": "爹",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「父」，下面是「多」，上下相合就是「爹」字。属拆字法。"
+    },
+    {
+      "id": "s6-185",
+      "title": "草字头在上，采在下",
+      "answer": "菜",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "上下",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "上下"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "上面是「草字头」，下面是「采」，上下相合就是「菜」字。属拆字法。"
+    },
+    {
+      "id": "s6-186",
+      "title": "方框里面藏着一个玉字",
+      "answer": "国",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「玉」字被「方框」从外面围住，合起来就是「国」字。属拆字法。"
+    },
+    {
+      "id": "s6-187",
+      "title": "方框里面藏着一个才字",
+      "answer": "团",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「才」字被「方框」从外面围住，合起来就是「团」字。属拆字法。"
+    },
+    {
+      "id": "s6-188",
+      "title": "方框里面藏着一个元字",
+      "answer": "园",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「元」字被「方框」从外面围住，合起来就是「园」字。属拆字法。"
+    },
+    {
+      "id": "s6-189",
+      "title": "方框里面藏着一个古字",
+      "answer": "固",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「古」字被「方框」从外面围住，合起来就是「固」字。属拆字法。"
+    },
+    {
+      "id": "s6-190",
+      "title": "方框里面藏着一个员字",
+      "answer": "圆",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「员」字被「方框」从外面围住，合起来就是「圆」字。属拆字法。"
+    },
+    {
+      "id": "s6-191",
+      "title": "门字框里面藏着一个木字",
+      "answer": "闲",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「木」字被「门字框」从外面围住，合起来就是「闲」字。属拆字法。"
+    },
+    {
+      "id": "s6-192",
+      "title": "门字框里面藏着一个市字",
+      "answer": "闹",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「市」字被「门字框」从外面围住，合起来就是「闹」字。属拆字法。"
+    },
+    {
+      "id": "s6-193",
+      "title": "门字框里面藏着一个王字",
+      "answer": "闰",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「王」字被「门字框」从外面围住，合起来就是「闰」字。属拆字法。"
+    },
+    {
+      "id": "s6-194",
+      "title": "门字框里面藏着一个兑字",
+      "answer": "阅",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「兑」字被「门字框」从外面围住，合起来就是「阅」字。属拆字法。"
+    },
+    {
+      "id": "s6-195",
+      "title": "门字框里面藏着一个活字",
+      "answer": "阔",
+      "answer_len": 1,
+      "type": "拆字",
+      "subtype": "包围",
+      "difficulty": 1,
+      "structure": null,
+      "tags": [
+        "拆字",
+        "包围"
+      ],
+      "source": "S6",
+      "license": "cc-by-4.0",
+      "jie": "「活」字被「门字框」从外面围住，合起来就是「阔」字。属拆字法。"
+    },
+    {
       "id": "shangshan-haishui",
       "title": "山上还有水",
       "answer": "汕",
@@ -6000,8 +9400,8 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-12-16",
-    "added": 0,
+    "through": "2026-12-17",
+    "added": 1,
     "days": [
       {
         "day": "2026-10-19",
@@ -6238,6 +9638,10 @@
       {
         "day": "2026-12-16",
         "id": "zhulan-dashui"
+      },
+      {
+        "day": "2026-12-17",
+        "id": "shizai-gaige-jiuguo-gai"
       }
     ],
     "ghosts": {}
