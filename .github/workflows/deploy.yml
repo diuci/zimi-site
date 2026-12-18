@@ -27,7 +27,12 @@ jobs:
 
       - name: 读出当前提交主题
         id: head
-        run: echo "msg=$(git log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "msg=manual-dispatch" >> "$GITHUB_OUTPUT"
+          else
+            echo "msg=$(git log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: 检出统一核心
         if: "!startsWith(steps.head.outputs.msg, 'deploy:')"

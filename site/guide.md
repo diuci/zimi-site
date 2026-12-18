@@ -1,33 +1,18 @@
-# 指南
+# 使用指南
 
-本仓只存放**呈现层**：页面骨架、样式、主题与部署流程。
-所有字谜内容来自 [diuci/chinese-character-riddle](https://github.com/diuci/chinese-character-riddle) 的 `riddles/`，由 CI 在构建时检出。
+字谜书收录 500 篇字谜与 100 条灯谜，按谜种、难度、谜底与类别整理，可阅读、搜索、练习和打印。
 
-## 架构
+## 怎么用
 
-```
-chinese-character-riddle         zimi-site（本仓）
-├── riddles/    N 篇 md   →   ├── site/            站点骨架（手写）
-├── data/riddles.json            ├── site/.vitepress/ 配置与主题
-├── tools/      内容工具       ├── tools/build-site.py  编译脚本
-└── LICENSE / PROVENANCE      └── .github/workflows/deploy.yml
-```
+- **猜字谜 / 灯谜**：进入「每日一谜」或「练一练」，看谜面输入谜底；答后看谜种与解析。
+- **解字台**：按谜目的拆解部件拼出汉字，适合拆字、增损类谜。
+- **字谜工坊**：从工坊字库中选字、拼出目标字，查看字形拆法。
+- **字谜书**：按索引浏览全部篇目，支持搜索与标签筛选。
+- **打印**：打印版逐个列出谜面、谜底与解析，适合课堂或活动使用。
 
-`site/riddles/`、`site/public/catalog.json` 都是 `tools/build-site.py` 在 CI 中生成的产物，不入库。
+## 内容与来源
 
-## 本地开发
-
-需要本机已 checkout 内容仓（默认同级目录 `../chinese-character-riddle`）：
-
-```bash
-npm install
-CONTENT_ROOT=../chinese-character-riddle npm run dev
-```
-
-## 构建
-
-```bash
-CONTENT_ROOT=../chinese-character-riddle SITE_BASE=/ npm run build
-```
-
-`CONTENT_ROOT` 指向内容仓根目录（需含 `riddles/` 与 `data/`）；`SITE_BASE` 绑定自定义域时为 `/`。
+- 古典字谜原文逐篇核验公有领域；古典匿名谜按年代上限判定，另含徐枕亚《文虎偶存》1 篇（1889–1937）。
+- 当代字谜、灯谜、注释、解析与选编采用 **CC BY 4.0**；引用请署名「来源：chinese-character-riddle / 丢词大作战」，注明是否修改并附许可链接。
+- 逐篇来源与版权依据见内容仓 `PROVENANCE.md`，全站统一说明见[主站法律中心](https://diuci.com/legal/)。
+- 发现错误或权利疑点，请联系 **hi@diuci.com**；核实后会更正、下架或补充授权。

@@ -49,6 +49,33 @@ def render_index(riddles):
     return '\n'.join(lines).rstrip() + '\n'
 
 
+def load_related(site_dir):
+    """谜底 → 延伸阅读（由根仓库 tools/build-cross-links.mjs 生成；缺文件时静默跳过）。"""
+    f = site_dir.parent / 'tools' / 'related.json'
+    if not f.exists():
+        return {}
+    try:
+        data = json.loads(f.read_text(encoding='utf-8'))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def append_related(text, answer, related):
+    items = (related.get(answer) or [])[:3]
+    if not items or '## 延伸阅读' in text:
+        return text
+    block = ['', '## 延伸阅读', '']
+    for it in items:
+        label = str(it.get('label') or '').replace('[', '').replace(']', '')
+        href = str(it.get('href') or '')
+        if label and href:
+            block.append('- [%s](%s)' % (label, href))
+    if len(block) <= 3:
+        return text
+    return text.rstrip() + '\n' + '\n'.join(block) + '\n'
+
+
 def riddle_details(riddle, content_root):
     page = content_root / str(riddle.get('path') or '')
     if not page.exists():
@@ -66,7 +93,7 @@ def riddle_details(riddle, content_root):
 def render_list(riddles, content_root):
     lines = ['---', 'title: 字谜清单', '---', '', '# 字谜清单', '',
              '共 %d 篇，按谜种和难度排列。适合浏览、挑选和安排猜谜顺序。' % len(riddles), '',
-             '<div class="riddle-list-toolbar"><a href="/print">打开 A4 打印版 →</a></div>']
+             '<div class="riddle-list-toolbar"><a href="/book/print.html">打开 A4 打印版 →</a></div>']
     bytype = {}
     for r in riddles:
         bytype.setdefault(str(r.get('type') or '其他'), []).append(r)
@@ -77,7 +104,7 @@ def render_list(riddles, content_root):
             clue, _ = riddle_details(r, content_root)
             href = str(r.get('path') or '').replace('riddles/', '', 1)
             href = re.sub(r'\.md$', '', href)
-            lines.append('    <a class="riddle-list-item" href="/riddles/%s"><b>%s</b><span>难度 %d</span><em>%s</em></a>' % (
+            lines.append('    <a class="riddle-list-item" href="/book/riddles/%s.html"><b>%s</b><span>难度 %d</span><em>%s</em></a>' % (
                 esc(href), esc(r.get('title') or ''), r.get('difficulty') or 0, esc(clue)))
         lines += ['  </div>', '</section>']
     return '\n'.join(lines).rstrip() + '\n'
@@ -85,7 +112,7 @@ def render_list(riddles, content_root):
 
 def render_print(riddles, content_root):
     lines = ['---', 'title: 字谜打印版', '---', '',
-             '<div class="riddle-print-toolbar"><button type="button" onclick="window.print()">打印这一页</button><a href="/list">返回字谜清单</a></div>',
+             '<div class="riddle-print-toolbar"><button type="button" onclick="window.print()">打印这一页</button><a href="/book/list.html">返回字谜清单</a></div>',
              '<div class="riddle-print-document">',
              '  <header class="riddle-print-cover"><h1>字谜 · A4 打印版</h1><p>共 %d 篇。先猜谜面，答案与解析统一放在最后。</p></header>' % len(riddles)]
     ordered = sorted(riddles, key=lambda r: (str(r.get('type') or ''), r.get('difficulty') or 0, str(r.get('title') or '')))
@@ -104,6 +131,41 @@ def render_print(riddles, content_root):
     return '\n'.join(lines).rstrip() + '\n'
 
 
+def render_lamp_index(lamps):
+    lines = ['---', 'title: 灯谜专题', 'description: 字谜、成语、地名、物品、诗词、节令六类灯谜共 %d 条，附谜底与解析。' % len(lamps), '---', '',
+             '# 灯谜专题', '',
+             '> 由 `tools/build-site.py` 从内容仓 `data/lamps.json` 生成，共 %d 条。灯谜与字谜同源而异趣：从拆字会意到成语典故，按类分列，附谜底与解析。' % len(lamps), '',
+             '[打开字谜索引](/riddles/索引) · [打开字谜清单](/list) · [去猜字谜游戏](/)', '']
+    bycat = {}
+    for it in lamps:
+        bycat.setdefault(str(it.get('category') or '其他'), []).append(it)
+    for cat in sorted(bycat):
+        items = sorted(bycat[cat], key=lambda x: (x.get('difficulty') or 0, str(x.get('id') or '')))
+        lines += ['', '## %s（%d）' % (cat, len(items)), '']
+        for it in items:
+            lines.append('- [%s](/lamp/%s) → **%s**（难度 %d）' % (it.get('title'), it.get('id'), it.get('answer'), it.get('difficulty') or 1))
+    lines += ['', '## 延伸', '', '- [画甲骨 · 字源故事](https://jiagu.diuci.com/stories/)', '- [学语文 · 字词辨析](https://k12.diuci.com/zibian/)', '- [汉兜猜字](https://handle.diuci.com/)', '']
+    return '\n'.join(lines) + '\n'
+
+
+def render_lamp_detail(it):
+    title = str(it.get('title') or '')
+    lines = ['---', 'title: %s' % title, 'description: 灯谜「%s」——谜底：%s。' % (title, it.get('answer') or ''), '---', '',
+             '# %s' % title, '',
+             '<div class="riddle-meta">',
+             '  <span class="riddle-tag">%s</span>' % esc(str(it.get('category') or '灯谜')),
+             '  <span class="riddle-tag">难度 %d</span>' % (it.get('difficulty') or 1),
+             '</div>', '',
+             '**谜面**：%s' % title, '',
+             '**谜底**：%s' % (it.get('answer') or ''), '',
+             '## 解析', '',
+             str(it.get('explanation') or '').strip(), '',
+             '## 出处', '',
+             '作者：%s · 许可：%s' % (it.get('author') or '丢词大作战', it.get('license') or 'cc-by-4.0'), '',
+             '<div class="riddle-pager"><a href="/book/lamp/">← 全部灯谜</a><a href="/">去猜字谜 →</a></div>', '']
+    return '\n'.join(lines) + '\n'
+
+
 def build(content_root, site_dir):
     riddles_src = content_root / 'riddles'
     data_json = content_root / 'data' / 'riddles.json'
@@ -120,6 +182,7 @@ def build(content_root, site_dir):
     out_riddles.mkdir(parents=True, exist_ok=True)
     out_public.mkdir(parents=True, exist_ok=True)
 
+    related = load_related(site_dir)
     copied = 0
     for p in sorted(riddles_src.rglob('*.md')):
         if p.name == '索引.md':
@@ -127,9 +190,22 @@ def build(content_root, site_dir):
         rel = p.relative_to(riddles_src)
         dest = out_riddles / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(p, dest)
+        text = p.read_text(encoding='utf-8')
+        m = re.search(r'^answer:\s*["\']?([^"\'\n]+)["\']?\s*$', text, re.M)
+        if m and related:
+            text = append_related(text, m.group(1).strip(), related)
+        dest.write_text(text, encoding='utf-8')
         copied += 1
 
+    # 让谜书首页文案随真源篇数同步，避免“98 道”这类旧数字写死在模板里
+    idx_path = site_dir / 'index.md'
+    if idx_path.exists():
+        idx_txt = idx_path.read_text(encoding='utf-8')
+        total = int(payload.get('count', 0) or len(payload.get('riddles', [])))
+        lo = int(payload.get('lampsCount', 0) or 0)
+        idx_txt = re.sub(r'(\n  text: ).*', r'\g<1>%d 道字谜，成书于此' % total, idx_txt, count=1)
+        idx_txt = re.sub(r'(\n  tagline: ).*', r'\g<1>谜面、谜底、解析按谜种与难度交叉索引，可浏览、可搜索、可打印。', idx_txt, count=1)
+        idx_path.write_text(idx_txt, encoding='utf-8')
     catalog = {
         'version': payload.get('version', 1),
         'count': payload.get('count', 0),
@@ -142,6 +218,24 @@ def build(content_root, site_dir):
     (out_riddles / '索引.md').write_text(render_index(riddles), encoding='utf-8')
     (site_dir / 'list.md').write_text(render_list(riddles, content_root), encoding='utf-8')
     (site_dir / 'print.md').write_text(render_print(riddles, content_root), encoding='utf-8')
+
+    lamps_json = content_root / 'data' / 'lamps.json'
+    if not lamps_json.exists():
+        raise SystemExit('找不到内容仓数据 %s；先跑内容仓构建或检查 CONTENT_ROOT' % lamps_json)
+    lamps = json.loads(lamps_json.read_text(encoding='utf-8')).get('items') or []
+    if not lamps:
+        raise SystemExit('灯谜数据为空：%s' % lamps_json)
+    out_lamp = site_dir / 'lamp'
+    if out_lamp.exists():
+        shutil.rmtree(out_lamp)
+    out_lamp.mkdir(parents=True, exist_ok=True)
+    (out_lamp / 'index.md').write_text(render_lamp_index(lamps), encoding='utf-8')
+    for it in lamps:
+        if not it.get('id'):
+            raise SystemExit('灯谜缺 id：%r' % it)
+        (out_lamp / (str(it['id']) + '.md')).write_text(render_lamp_detail(it), encoding='utf-8')
+    (out_public / 'lamps.json').write_text(
+        json.dumps({'count': len(lamps), 'lamps': lamps}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return copied, payload.get('count', 0)
 
 
@@ -161,6 +255,9 @@ def selftest():
                          'type': '增损', 'difficulty': 1, 'author': '佚名', 'era': '清', 'source': 'S1',
                          'license': 'public-domain', 'copyright': {'text': 'public-domain', 'annotations': 'cc-by-4.0'},
                          'tags': [], 'path': 'riddles/增损/山上还有山.md'}]}), encoding='utf-8')
+        (content / 'data' / 'lamps.json').write_text(json.dumps({'count': 1, 'items': [
+            {'id': 'ld-001', 'title': '山上还有山', 'answer': '出', 'category': '字谜', 'difficulty': 1,
+             'explanation': '两山相叠为出。', 'author': '丢词大作战', 'license': 'cc-by-4.0'}]}, ensure_ascii=False), encoding='utf-8')
         site = tdr / 'site'
         copied, count = build(content, site)
         failures = []
@@ -183,6 +280,11 @@ def selftest():
         body = (site / 'riddles' / '增损' / '山上还有山.md').read_text(encoding='utf-8')
         if '谜面' not in body:
             failures.append('谜目页内容缺 谜面')
+        if not (site / 'lamp' / 'index.md').exists() or not (site / 'lamp' / 'ld-001.md').exists():
+            failures.append('灯谜页未生成')
+        lamp_body = (site / 'lamp' / 'ld-001.md').read_text(encoding='utf-8') if (site / 'lamp' / 'ld-001.md').exists() else ''
+        if '两山相叠为出' not in lamp_body or '谜底' not in lamp_body:
+            failures.append('灯谜详情缺解析或谜底')
     if failures:
         print('build-site.py selftest FAILED:')
         for f in failures:

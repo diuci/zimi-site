@@ -28,6 +28,12 @@ export default defineConfig({
   outDir: fileURLToPath(new URL('dist/book', import.meta.url)),
 
   sitemap: { hostname: origin },
+  transformHtml(code) {
+    return code
+      .replace(/<a href="#VPContent"[^>]*class="VPSkipLink[^>]*>.*?<\/a>/g, '')
+      .replace(/<div class="caret" role="button" aria-label="toggle section" tabindex="0"/g, '<div class="caret" aria-hidden="true"')
+      .replace(/<div class="VPContent([^"]*)" id="VPContent"/, '<div class="VPContent$1" id="main-content" tabindex="-1"')
+  },
 
   // 谜书是静态生成页面：每页输出 canonical、OG 与 WebSite/CollectionPage JSON-LD。
   transformPageData(pageData) {
@@ -89,6 +95,11 @@ export default defineConfig({
         items: [
           { text: '索引', link: '/riddles/索引' },
           { text: '字谜清单', link: '/list' },
+          { text: '灯谜专题', link: '/lamp/' },
+          { text: '谜格百科', link: '/ge/' },
+          { text: '主题灯谜会', link: '/lamp-meets/' },
+          { text: '每日一谜归档', link: '/daily/' },
+          { text: '字谜工坊字库', link: '/forge/' },
           { text: '打印版', link: '/print' },
           { text: '指南', link: '/guide' },
         ],
