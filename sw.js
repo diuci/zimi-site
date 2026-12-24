@@ -1,5 +1,5 @@
 /* 丢词夺理 zimi Service Worker（自动生成） */
-const VERSION = 'dc-zimi-2026-12-24-dc745fcd';
+const VERSION = 'dc-zimi-2026-12-24-5867041f';
 const CORE = ['/', '/offline.html'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((c) => Promise.allSettled(CORE.map((u) => c.add(new Request(u, { cache: 'reload' }))))).then(() => self.skipWaiting()));

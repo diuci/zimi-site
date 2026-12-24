@@ -1,6 +1,6 @@
 <script setup>
 // 猜谜 · 游戏主容器。
-//   每日一谜 / 自由练习 —— 已上线（每日冻结、打字判分、大键盘）
+//   每日一谜 / 随便猜 —— 已上线（每日冻结、打字判分、大键盘）
 //   字谜工坊 —— 已上线（选拆解字 → 解字台拼装 → 写谜面 → 谜册/挑战链接）
 // 挑战链接（?forge=…）打开时自动切到工坊页。
 import { ref, onMounted } from 'vue'
@@ -14,7 +14,7 @@ const tab = ref('daily')
 
 const TABS = [
   { id: 'daily', label: '每日一谜' },
-  { id: 'practice', label: '自由练习' },
+  { id: 'practice', label: '随便猜' },
   { id: 'forge', label: '字谜工坊' },
   { id: 'book', label: '谜库', href: '/book/riddles/索引' },
 ]
