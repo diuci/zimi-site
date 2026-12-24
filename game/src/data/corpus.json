@@ -24900,8 +24900,8 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-12-17",
-    "added": 0,
+    "through": "2026-12-24",
+    "added": 7,
     "days": [
       {
         "day": "2026-10-19",
@@ -25142,6 +25142,34 @@
       {
         "day": "2026-12-17",
         "id": "shizai-gaige-jiuguo-gai"
+      },
+      {
+        "day": "2026-12-18",
+        "id": "bantui-banjiu"
+      },
+      {
+        "day": "2026-12-19",
+        "id": "simazhao-zhixin"
+      },
+      {
+        "day": "2026-12-20",
+        "id": "taiyang-gua-zai-shushao"
+      },
+      {
+        "day": "2026-12-21",
+        "id": "shangxia-xianglian"
+      },
+      {
+        "day": "2026-12-22",
+        "id": "s5-192"
+      },
+      {
+        "day": "2026-12-23",
+        "id": "renyan-chengxin"
+      },
+      {
+        "day": "2026-12-24",
+        "id": "s7-304"
       }
     ],
     "ghosts": {}
