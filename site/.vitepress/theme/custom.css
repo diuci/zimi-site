@@ -505,9 +505,15 @@ body::after {
 /* ================================================================
    首页首屏（VitePress 内建 home 布局：hero + features）
    让内建组件吃宣纸令牌色，与主站 .hero 同一语言。 */
-.VPHome .VPHomeHero{padding:32px 0 24px;background:transparent}
+/* 顶栏是文档流内（相对定位）而非悬浮，hero 不能再吃 VitePress 默认的 -nav-height 负外边距，否则 H1 会被顶栏切掉 */
+.VPHome .VPHomeHero{margin-top:0;padding:32px 0 24px;background:transparent}
 .VPHome .VPHomeActions,.VPHome .actions{margin:0}
 .VPHome .VPHomeHero .name{font-size:clamp(34px,5vw,54px)}
+/* 书名式大标题不再被 VitePress 的 50% 宽度截成孤字换行；卡片标题改回正常行高与圆体，不再压住说明文字 */
+.VPHome .VPHomeHero .text{max-width:none;font-size:clamp(30px,4.2vw,50px);line-height:1.3;white-space:normal}
+/* 核心的 html body h2{font-size:var(--dc-fs-h2)!important} 会把卡片 h2 顶成 36px，这里显式收回 22px */
+.VPHome .VPFeatures .title{font-size:22px!important;line-height:1.4;font-family:var(--font-round);font-weight:700}
+.VPHome .VPFeatures .details{font-size:16px;line-height:1.75;color:var(--ink-soft)}
 .VPHome .VPFeatures .item{padding:18px}
 .VPHome .VPHomeHero .name {
   font-family: var(--font-round);
