@@ -734,3 +734,14 @@ body::after {
 
 /* 对比度：主按钮在两套主题下都使用 on-accent 文字 */
 .VPButton.brand{--vp-button-brand-text:var(--on-accent);--vp-button-brand-hover-text:var(--on-accent);--vp-button-brand-active-text:var(--on-accent);--vp-button-brand-hover-bg:var(--vp-c-brand-2);--vp-button-brand-hover-border:var(--vp-c-brand-2);--vp-button-brand-active-bg:var(--vp-c-brand-2);--vp-button-brand-active-border:var(--vp-c-brand-2)}
+
+/* ================================================================
+   v2.2（2026-12-25，第三轮 UI 归一）：字谜清单卡不再整卡下划线；
+   功能卡图标换线性 SVG 后的尺寸；卡片字号与全站对齐。
+   ================================================================ */
+.vp-doc a.riddle-list-item { text-decoration: none !important; color: var(--ink) !important; }
+.riddle-list-item b { font-family: var(--round); font-size: 18px; font-weight: 400; }
+.riddle-list-item span { font-size: 13px; }
+.riddle-list-item em { font-size: 15px; }
+.VPFeature .icon img, .VPFeature .VPImage.icon { width: 40px; height: 40px; }
+.VPFeature .box .icon { background: var(--wash-2); border-radius: 14px; }
