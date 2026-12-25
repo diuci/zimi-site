@@ -74,6 +74,8 @@ export default defineConfig({
 
     // 侧栏抽屉的折叠按钮文案
     sidebarMenuLabel: '目录',
+    returnToTopLabel: '回到顶部',
+    outlineTitle: '本页目录',
 
     // 顶栏由统一核心的七站配置生成；统一体系之外的站点不进入导航。
     nav: sites.sites.map(site => ({
