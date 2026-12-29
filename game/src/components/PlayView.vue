@@ -329,20 +329,20 @@ onMounted(() => {
 
 <style scoped>
 .stylebar { display: flex; gap: 6px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
-.stylelabel { color: var(--ink-faint); font-size: 12.5px; margin: 0 2px; }
+.stylelabel { color: var(--ink-faint); font-size: 13px; margin: 0 2px; }
 .stylebar button {
-  padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--surface-hi); color: var(--ink-soft);
-  font-size: 13px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
 }
 .stylebar button.on { background: var(--c-primary); border-color: var(--c-primary); color: var(--paper); }
 .stylebar button:not(.on):hover { border-color: var(--c-primary); color: var(--c-primary); }
 .filters { margin-bottom: 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .chips button {
-  padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--surface-hi); color: var(--ink-soft);
-  font-size: 13px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
   transition: border-color .15s, color .15s, background .15s;
 }
 .chips button.on { background: var(--c-primary); border-color: var(--c-primary); color: var(--paper); }
@@ -350,8 +350,8 @@ onMounted(() => {
 .hud { font-size: 13px; color: var(--ink-faint); }
 .ach { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
 .achchip {
-  padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px;
-  color: var(--ink-faint); font-size: 11.5px;
+  padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+  color: var(--ink-faint); font-size: 13px;
 }
 .achchip.done { border-color: var(--c-ok); color: var(--c-ok); }
 
@@ -360,7 +360,7 @@ onMounted(() => {
   color: var(--ink-faint); font-size: 13px;
 }
 .stars { color: var(--c-primary); letter-spacing: 2px; }
-.daytag { color: var(--ink-faint); font-size: 12.5px; }
+.daytag { color: var(--ink-faint); font-size: 13px; }
 .mian {
   margin: 14px 0 4px;
   font-family: var(--serif); font-size: 30px; letter-spacing: 6px;
@@ -371,16 +371,16 @@ onMounted(() => {
 .hintbar { display: flex; gap: 10px; align-items: center; margin: 10px 0 0; flex-wrap: wrap; }
 .hinttext { color: var(--ink-soft); font-size: 14px; }
 .ghostbtn {
-  padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px;
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px;
   background: transparent; color: var(--ink-soft);
-  font-size: 13px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
 }
 .ghostbtn:hover:not(:disabled) { border-color: var(--c-primary); color: var(--c-primary); }
 .ghostbtn:disabled { opacity: .55; cursor: default; }
 .noteline {
   display: flex; gap: 10px; align-items: center;
   margin-top: 10px; min-height: 20px;
-  color: var(--c-mis); font-size: 13.5px;
+  color: var(--c-mis); font-size: 14px;
 }
 .verdict .ans { font-size: 17px; }
 .verdict .ans.ok { color: var(--c-ok); }
@@ -393,15 +393,15 @@ onMounted(() => {
 .struct { margin-top: 8px; color: var(--ink-soft); font-size: 15px; letter-spacing: 2px; }
 .jie {
   margin-top: 10px; padding: 12px 14px;
-  background: var(--wash-1); border-radius: 10px;
-  line-height: 1.9; font-size: 14px; color: var(--ink);
+  background: var(--wash-1); border-radius: var(--radius);
+  line-height: 1.95; font-size: 15px; color: var(--ink);
 }
 .pts { margin-top: 8px; color: var(--c-ok); font-size: 14px; }
 .actions { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
 .mainbtn {
-  padding: 9px 22px; border: 1px solid var(--c-primary); border-radius: 9px;
-  background: var(--c-primary); color: var(--paper);
-  font-size: 15px; cursor: pointer; font-family: var(--round);
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: 1px solid var(--c-primary); border-radius: 999px;
+  background: var(--c-primary); color: var(--on-accent);
+  font-size: 16px; cursor: pointer; font-family: var(--round);
 }
 .mainbtn:hover { filter: brightness(1.06); }
 </style>
