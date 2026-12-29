@@ -79,7 +79,7 @@ function onInput(e) {
   border: 1px solid var(--line);
   background: var(--surface-hi);
   color: var(--ink);
-  border-radius: 9px;
+  border-radius: var(--radius-sm);
   font-size: 20px;
   font-family: var(--serif);
   cursor: pointer;
@@ -89,13 +89,13 @@ function onInput(e) {
 .key:hover:not(:disabled) { border-color: var(--c-primary); color: var(--c-primary); }
 .key:active:not(:disabled) { transform: scale(.92); }
 .manual {
-  display: flex; align-items: center; gap: 8px;
-  margin-top: 12px; font-size: 13px; color: var(--ink-faint);
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 12px; font-size: 14px; color: var(--ink-faint);
 }
 .manual input {
   flex: 1; max-width: 180px;
-  padding: 7px 10px;
-  border: 1px solid var(--line); border-radius: 8px;
+  min-height: 44px; padding: 8px 12px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--surface-hi); color: var(--ink);
   font-size: 16px; font-family: var(--serif);
 }

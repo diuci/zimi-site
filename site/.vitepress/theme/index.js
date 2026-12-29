@@ -32,14 +32,15 @@ function mountLearningBar(route) {
   bar.setAttribute('role', 'group')
   bar.setAttribute('aria-label', '学习工具')
   bar.innerHTML = `<span class="dc-sr-only" data-dc-learning="${attr}"></span>` +
-    `<button class="dc-chip dc-fav-btn" type="button" data-dc-fav="${attr}" data-dc-fav-text aria-pressed="false">收藏</button>` +
-    `<button class="dc-chip dc-fav-btn" type="button" data-dc-review="${attr}" data-dc-review-text aria-pressed="false">要复习</button>`
+    `<button class="dc-button dc-fav-btn" type="button" data-dc-fav="${attr}" data-dc-fav-text aria-pressed="false">收藏</button>` +
+    `<button class="dc-button dc-fav-btn" type="button" data-dc-review="${attr}" data-dc-review-text aria-pressed="false">要复习</button>`
   const anchor = doc.querySelector('.riddle-meta, .riddle-pager') || h1
   if (anchor) anchor.insertAdjacentElement('afterend', bar)
   bindLearning(doc, 'zimi', { recordVisit: false })
 }
 
 function fixSidebarA11y() {
+  document.querySelectorAll('.VPFeature .icon img').forEach(img => { img.setAttribute('alt', ''); img.setAttribute('aria-hidden', 'true') })
   document.querySelectorAll('.VPSidebarItem.collapsible .item .caret[role="button"]').forEach(el => {
     el.removeAttribute('role')
     el.removeAttribute('tabindex')

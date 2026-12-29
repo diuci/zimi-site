@@ -198,19 +198,19 @@ function tryPlay(key, answer) {
   background: var(--card-grad); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 22px 20px; box-shadow: var(--shadow); margin-bottom: 16px;
 }
-.card h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 19px; }
-.lead { margin: 0 0 12px; color: var(--ink-soft); font-size: 14px; }
+.card h2 { margin: 0 0 8px; font-family: var(--round); font-size: 22px; font-weight: 700; }
+.lead { margin: 0 0 12px; color: var(--ink-soft); font-size: 15px; }
 .byline { color: var(--ink-faint); font-size: 13px; }
 .note-top {
   margin: 0 0 12px; padding: 8px 12px;
-  border: 1px solid var(--line); border-radius: 9px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--surface-hi); color: var(--c-primary);
-  font-size: 13.5px;
+  font-size: 14px;
 }
 .chars { display: flex; flex-wrap: wrap; gap: 8px; }
 .charbtn {
   width: 52px; height: 52px;
-  border: 1px solid var(--line); border-radius: 10px;
+  border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--surface-hi); color: var(--ink);
   font-family: var(--serif); font-size: 26px; cursor: pointer;
   transition: border-color .15s, color .15s, transform .1s;
@@ -224,25 +224,25 @@ function tryPlay(key, answer) {
 .win { margin: 10px 0; color: var(--c-ok); font-size: 16px; }
 .big { font-family: var(--serif); font-size: 30px; color: var(--c-primary); }
 .struct { margin-top: 6px; color: var(--ink-soft); font-size: 14.5px; letter-spacing: 2px; }
-.field { display: block; margin: 12px 0; font-size: 13.5px; color: var(--ink-soft); }
+.field { display: block; margin: 14px 0; font-size: 14px; color: var(--ink-soft); }
 .field textarea, .field input {
   display: block; width: 100%; margin-top: 6px;
-  padding: 9px 11px;
-  border: 1px solid var(--line); border-radius: 9px;
+  min-height: 48px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--surface-hi); color: var(--ink);
   font-size: 16px; font-family: var(--serif);
 }
-.miss { color: var(--c-mis); font-size: 13.5px; }
+.miss { color: var(--c-mis); font-size: 14px; }
 .ops-row { display: flex; gap: 10px; margin-top: 12px; align-items: center; }
 .mainbtn {
-  padding: 9px 22px; border: 1px solid var(--c-primary); border-radius: 9px;
-  background: var(--c-primary); color: var(--paper);
-  font-size: 15px; cursor: pointer; font-family: var(--round);
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: 1px solid var(--c-primary); border-radius: 999px;
+  background: var(--c-primary); color: var(--on-accent);
+  font-size: 16px; cursor: pointer; font-family: var(--round);
 }
 .ghostbtn {
-  padding: 6px 13px; border: 1px solid var(--line); border-radius: 8px;
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px;
   background: transparent; color: var(--ink-soft);
-  font-size: 13px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
 }
 .ghostbtn:hover { border-color: var(--c-primary); color: var(--c-primary); }
 .ghostbtn.danger:hover { border-color: var(--c-mis); color: var(--c-mis); }
@@ -252,17 +252,17 @@ function tryPlay(key, answer) {
 }
 .entry:first-of-type { border-top: 0; }
 .entry-clue { font-family: var(--serif); font-size: 17px; }
-.entry-by { color: var(--ink-faint); font-size: 12.5px; margin-top: 2px; }
+.entry-by { color: var(--ink-faint); font-size: 13px; margin-top: 2px; }
 .entry-ops { display: flex; gap: 6px; align-items: center; }
 .mininput {
-  width: 44px; height: 36px; text-align: center;
-  border: 1px solid var(--line); border-radius: 8px;
+  width: 52px; height: 44px; text-align: center;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--surface-hi); color: var(--ink);
   font-size: 17px; font-family: var(--serif);
 }
 .linkrow {
   margin: 10px 0 0; padding: 8px 10px;
-  background: var(--wash-1); border-radius: 8px;
-  font-size: 12px; color: var(--ink-soft); word-break: break-all;
+  background: var(--wash-1); border-radius: var(--radius-sm);
+  font-size: 13px; color: var(--ink-soft); word-break: break-all;
 }
 </style>

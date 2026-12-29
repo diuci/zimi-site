@@ -19,30 +19,27 @@
 
 .VPNav,.VPFooter{display:none!important}
 .VPContent{padding-top:0!important}
-.dc-vitepress-tool:nth-child(2){display:none}
-@media (max-width:1080px){.dc-vitepress-tool:nth-child(2){display:grid}}
 
 /* VitePress 只做覆盖适配：布局仍由 VitePress 生成，不引入 Vue SPA 外壳。 */
 :root {
   --font-serif: var(--serif);
   --font-round: var(--round);
   --font-kai: var(--brush);
-  --dc-radius: var(--radius);
 
   --vp-c-brand-1: var(--cinnabar);
   --vp-c-brand-2: var(--cinnabar-deep);
-  --vp-c-brand-3: #8f2c1e;
-  --vp-c-brand-soft: rgba(200, 68, 46, 0.12);
+  --vp-c-brand-3: var(--cinnabar-deep);
+  --vp-c-brand-soft: color-mix(in srgb, var(--cinnabar) 12%, transparent);
   --vp-c-bg: var(--paper);
-  --vp-c-bg-alt: #faf6ec;
-  --vp-c-bg-soft: #efe7d7;
+  --vp-c-bg-alt: var(--paper-2);
+  --vp-c-bg-soft: var(--paper-2);
   --vp-c-bg-elv: var(--card-hi);
   --vp-c-text-1: var(--ink);
   --vp-c-text-2: var(--ink-soft);
   --vp-c-text-3: var(--ink-faint);
   --vp-c-divider: var(--line);
-  --vp-c-gutter: #e3d8c4;
-  --vp-c-border: #ddd0b8;
+  --vp-c-gutter: var(--line);
+  --vp-c-border: var(--line);
 }
 
 /* 夜墨：本站只补 VitePress 那一份，宣纸/夜墨本身在正本里 */
@@ -50,18 +47,18 @@
 html.dark {
   --vp-c-brand-1: var(--cinnabar);
   --vp-c-brand-2: var(--cinnabar-deep);
-  --vp-c-brand-3: #f49b81;
-  --vp-c-brand-soft: rgba(226, 105, 76, 0.14);
+  --vp-c-brand-3: var(--gold);
+  --vp-c-brand-soft: color-mix(in srgb, var(--cinnabar) 16%, transparent);
   --vp-c-bg: var(--paper);
-  --vp-c-bg-alt: #1d1913;
+  --vp-c-bg-alt: var(--paper-2);
   --vp-c-bg-soft: var(--paper-2);
   --vp-c-bg-elv: var(--card-hi);
   --vp-c-text-1: var(--ink);
   --vp-c-text-2: var(--ink-soft);
   --vp-c-text-3: var(--ink-faint);
   --vp-c-divider: var(--line);
-  --vp-c-gutter: #2a241c;
-  --vp-c-border: #453c30;
+  --vp-c-gutter: var(--line);
+  --vp-c-border: var(--line);
 }
 
 /* ---------------------------------------------------------------- 纸面 */
@@ -153,7 +150,7 @@ body::after {
   grid-row: 1 / span 2;
   width: 40px;
   height: 40px;
-  border-radius: 9px;
+  border-radius: var(--radius-sm);
   background: linear-gradient(155deg, var(--cinnabar), var(--cinnabar-deep));
   color: var(--on-accent);
   display: grid;
@@ -161,7 +158,7 @@ body::after {
   font-family: var(--font-round);
   font-size: 23px;
   line-height: 1;
-  box-shadow: 0 3px 10px -2px rgba(200, 68, 46, 0.5);
+  box-shadow: 0 3px 10px -2px color-mix(in srgb, var(--cinnabar) 50%, transparent);
   transform: rotate(-4deg);
 }
 /* 站名下的拉丁副标 DIUCI，与主站 brand-s 同构 */
@@ -170,9 +167,9 @@ body::after {
   grid-column: 2;
   grid-row: 2;
   font-family: var(--font-round);
-  font-size: 10px;
-  letter-spacing: 0.24em;
-  line-height: 1.8;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
   color: var(--ink-faint);
 }
 
@@ -310,7 +307,7 @@ body::after {
 .VPDoc h3,
 .VPDoc h4 {
   font-family: var(--font-round);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.03em;
   line-height: 1.35;
 }
@@ -379,7 +376,7 @@ body::after {
 .VPDocFooter .pager-link {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--dc-radius);
+  border-radius: var(--dc-card-radius);
   transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 .VPDocFooter .pager-link:hover {
@@ -390,6 +387,7 @@ body::after {
 .VPDocFooter .pager-link .desc {
   color: var(--cinnabar);
   font-family: var(--font-round);
+  font-size: 13px;
 }
 
 /* ---------------------------------------------------------------- 搜索 */
@@ -462,7 +460,7 @@ body::after {
   font-size: 16px;
 }
 .VPModal .search {
-  border-radius: var(--dc-radius);
+  border-radius: var(--radius);
   border: 1px solid var(--line);
   background: var(--vp-c-bg-elv);
 }
@@ -517,7 +515,7 @@ body::after {
 .VPHome .VPFeatures .item{padding:18px}
 .VPHome .VPHomeHero .name {
   font-family: var(--font-round);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.02em;
 }
 .VPHome .VPHomeHero .clip {
@@ -549,7 +547,7 @@ body::after {
 .VPHome .VPFeatures .item {
   background: var(--card-grad);
   border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
+  border-radius: var(--dc-card-radius);
   box-shadow: var(--shadow);
   transition: transform 0.2s, border-color 0.2s;
 }
@@ -562,7 +560,7 @@ body::after {
 }
 .VPHome .VPFeatures .item h3 {
   font-family: var(--font-round);
-  font-weight: 400;
+  font-weight: 700;
 }
 .VPHome .VPFeatures .item p {
   font-family: var(--font-kai);
@@ -582,7 +580,7 @@ body::after {
 .vp-doc h1 {
   font-family: var(--font-round);
   font-size: 2rem;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.08em;
   border-bottom: 2px solid var(--line);
   padding-bottom: 12px;
@@ -593,8 +591,8 @@ body::after {
 .vp-doc blockquote {
   border-left: 3px solid var(--cinnabar);
   background: var(--surface);
-  border-radius: 0 8px 8px 0;
-  padding: 8px 14px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 10px 16px;
   margin: 0 0 16px;
   font-family: var(--font-kai);
   color: var(--ink-soft);
@@ -612,6 +610,7 @@ body::after {
   font-family: var(--font-round);
   color: var(--cinnabar);
   font-size: 1.4rem;
+  font-weight: 700;
 }
 .vp-doc h3 {
   font-family: var(--font-round);
@@ -623,7 +622,7 @@ body::after {
 .vp-doc :not(pre) > code {
   background: var(--vp-c-bg-soft);
   border: 1px solid var(--line);
-  border-radius: 5px;
+  border-radius: 6px;
   padding: 0.1em 0.4em;
   color: var(--ink);
 }
@@ -639,27 +638,27 @@ body::after {
 .riddle-list-group>h2{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;font-family:var(--round)}
 .riddle-list-group>h2 span{font-size:14px;color:var(--ink-faint);font-weight:400}
 .riddle-list-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.riddle-list-item{display:flex;flex-direction:column;gap:5px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface-hi);color:var(--ink);text-decoration:none}
+.riddle-list-item{display:flex;flex-direction:column;gap:5px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--dc-card-radius);background:var(--surface-hi);color:var(--ink);text-decoration:none}
 .riddle-list-item:hover{border-color:var(--cinnabar)}
 .riddle-list-item b{font-family:var(--round);font-size:17px;font-weight:400}
-.riddle-list-item span{font-size:12px;color:var(--cinnabar)}
+.riddle-list-item span{font-size:13px;color:var(--cinnabar)}
 .riddle-list-item em{font-family:var(--serif);font-size:14px;color:var(--ink-soft);font-style:normal;line-height:1.7}
 
 /* ---------------------------------------------------------------- A4 打印版 */
 .riddle-print-toolbar a{background:var(--surface-hi);color:var(--ink);border-color:var(--line)}
-.riddle-print-document{max-width:760px;margin:0 auto;padding:28px;background:var(--surface-hi);border:1px solid var(--line);border-radius:14px}
+.riddle-print-document{max-width:760px;margin:0 auto;padding:28px;background:var(--surface-hi);border:1px solid var(--line);border-radius:var(--dc-card-radius)}
 .riddle-print-cover{padding-bottom:20px;margin-bottom:24px;border-bottom:2px solid var(--ink)}
 .riddle-print-cover p{color:var(--ink-soft)}
 .riddle-puzzle-section>h2,.riddle-answer-section>h2{padding-bottom:8px;border-bottom:1px solid var(--line);font-family:var(--round)}
 .riddle-print-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
-.riddle-print-card{min-height:190px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);break-inside:avoid;page-break-inside:avoid}
-.riddle-print-card>span{font-size:11px;color:var(--ink-faint);letter-spacing:.06em}
-.riddle-print-card h3{margin:10px 0;font-family:var(--round);font-size:18px;font-weight:400}
+.riddle-print-card{min-height:190px;padding:16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);break-inside:avoid;page-break-inside:avoid}
+.riddle-print-card>span{font-size:13px;color:var(--ink-faint);letter-spacing:.06em}
+.riddle-print-card h3{margin:10px 0;font-family:var(--round);font-size:18px;font-weight:700}
 .riddle-print-card p{font-family:var(--serif);font-size:16px;line-height:1.8}
-.riddle-print-card em{display:block;margin-top:18px;font-size:12px;color:var(--ink-faint);font-style:normal}
+.riddle-print-card em{display:block;margin-top:18px;font-size:13px;color:var(--ink-faint);font-style:normal}
 .riddle-answer-section{margin-top:30px}
 .riddle-answer-card{padding:14px 0;border-bottom:1px dotted var(--line);break-inside:avoid;page-break-inside:avoid}
-.riddle-answer-card h3{margin:0 0 6px;font-family:var(--round);font-size:16px;font-weight:400}
+.riddle-answer-card h3{margin:0 0 6px;font-family:var(--round);font-size:16px;font-weight:700}
 .riddle-answer-card p{font-size:14px;line-height:1.8;color:var(--ink-soft)}
 .riddle-answer-card p+p{margin-top:5px}
 
@@ -706,7 +705,7 @@ body::after {
   :root { --vp-nav-height: var(--dc-nav-h); }
   .dc-menu { top: var(--dc-nav-h); }
   .VPFooter .container { padding: 14px 16px; }
-  .VPFooter .message, .VPFooter .copyright { text-align: center; font-size: 12px; line-height: 1.8; }
+  .VPFooter .message, .VPFooter .copyright { text-align: center; font-size: 13px; line-height: 1.8; }
   .VPNavBar .wrapper {
     height: 56px;
     padding: 0;
@@ -729,8 +728,6 @@ body::after {
   }
 }
 
-/* 菜单与底栏使用核心 chrome.css；此处仅保留 VitePress 插槽布局。 */
-.dc-nav-actions { display: flex; align-items: center; gap: 10px; }
 
 /* 对比度：主按钮在两套主题下都使用 on-accent 文字 */
 .VPButton.brand{--vp-button-brand-text:var(--on-accent);--vp-button-brand-hover-text:var(--on-accent);--vp-button-brand-active-text:var(--on-accent);--vp-button-brand-hover-bg:var(--vp-c-brand-2);--vp-button-brand-hover-border:var(--vp-c-brand-2);--vp-button-brand-active-bg:var(--vp-c-brand-2);--vp-button-brand-active-border:var(--vp-c-brand-2)}
@@ -740,8 +737,24 @@ body::after {
    功能卡图标换线性 SVG 后的尺寸；卡片字号与全站对齐。
    ================================================================ */
 .vp-doc a.riddle-list-item { text-decoration: none !important; color: var(--ink) !important; }
-.riddle-list-item b { font-family: var(--round); font-size: 18px; font-weight: 400; }
+.riddle-list-item b { font-family: var(--round); font-size: 18px; font-weight: 600; }
 .riddle-list-item span { font-size: 13px; }
 .riddle-list-item em { font-size: 15px; }
 .VPFeature .icon img, .VPFeature .VPImage.icon { width: 40px; height: 40px; }
 .VPFeature .box .icon { background: var(--wash-2); border-radius: 14px; }
+
+/* ================================================================
+   v2.3（2026-12-29，UI 深度审计整改）
+   · 死选择器 dc-vitepress-tool 已删；图标底用 --wash-2 圆角跟全站半径。
+   · 正文首行标题下副标题（原 10px）已抬到 13px，与品牌副标一致。
+   · VitePress 顶部书库大标题（VPHome hero name / text）与主站 h1 同重。
+   · 功能卡 / 清单卡 / 打印文档统一 24px 卡片圆角，小字 ≥13px。
+   ================================================================ */
+.VPFeature .icon { border-radius: var(--radius) !important; }
+@media (max-width: 768px){
+  .VPDoc h1{font-size:1.7rem}
+  .VPNavBarTitle .title::after{font-size:13px}
+}
+
+/* v2.3 · VitePress 跳过链接（聚焦时可见）也统一 13px */
+html body a.VPSkipLink { font-size: 13px; }

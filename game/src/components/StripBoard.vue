@@ -156,7 +156,7 @@ function undoAll() {
 .blocks { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .blk {
   min-width: 46px; height: 46px; padding: 0 8px;
-  border: 1px solid var(--line); border-radius: 10px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--surface-hi); color: var(--ink);
   font-family: var(--serif); font-size: 22px;
   cursor: pointer; transition: border-color .15s, color .15s, transform .1s;
@@ -166,42 +166,42 @@ function undoAll() {
 .blk:active:not(:disabled) { transform: scale(.92); }
 .toolbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 10px; }
 .op {
-  padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--surface-hi); color: var(--ink-soft);
-  font-size: 13.5px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
 }
 .op.on { border-color: var(--c-primary); color: var(--c-primary); }
 .op:disabled { opacity: .5; cursor: default; }
 .desk {
   margin-top: 14px; padding: 12px;
-  border: 1.5px dashed var(--line); border-radius: 12px;
+  border: 1.5px dashed var(--line); border-radius: var(--radius);
   display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
   min-height: 64px;
 }
-.desklabel { color: var(--ink-faint); font-size: 12.5px; flex: none; }
+.desklabel { color: var(--ink-faint); font-size: 13px; flex: none; }
 .slots { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; }
 .slot {
   width: 44px; height: 44px;
-  border: 1px solid var(--c-primary); border-radius: 10px;
+  border: 1px solid var(--c-primary); border-radius: var(--radius-sm);
   background: var(--wash-2); color: var(--c-primary);
   font-family: var(--serif); font-size: 22px; cursor: pointer;
 }
 .slot:disabled { cursor: default; }
 .empty { color: var(--ink-faint); font-size: 13px; }
 .merge {
-  padding: 8px 18px; border-radius: 9px; border: 1px solid var(--line);
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid var(--line);
   background: var(--surface-hi); color: var(--ink-faint);
-  font-size: 14px; cursor: default; font-family: var(--round);
+  font-size: 15px; cursor: default; font-family: var(--round);
 }
 .merge:disabled { opacity: .6; }
 .stripops { display: flex; gap: 10px; align-items: center; margin-top: 10px; }
 .ghostbtn {
-  padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px;
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px;
   background: transparent; color: var(--ink-soft);
-  font-size: 13px; cursor: pointer; font-family: var(--round);
+  font-size: 14px; cursor: pointer; font-family: var(--round);
 }
 .ghostbtn:hover { border-color: var(--c-primary); color: var(--c-primary); }
-.tip { color: var(--ink-faint); font-size: 12.5px; }
+.tip { color: var(--ink-faint); font-size: 13px; }
 .tip:not(:empty) { color: var(--c-mis); }
 .shake { animation: shake .35s; }
 @keyframes shake {
