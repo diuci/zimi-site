@@ -30,7 +30,6 @@ export default defineConfig({
   sitemap: { hostname: origin },
   transformHtml(code) {
     return code
-      .replace(/<a href="#VPContent"[^>]*class="VPSkipLink[^>]*>.*?<\/a>/g, '')
       .replace(/<div class="caret" role="button" aria-label="toggle section" tabindex="0"/g, '<div class="caret" aria-hidden="true"')
       .replace(/<div class="VPContent([^"]*)" id="VPContent"/, '<div class="VPContent$1" id="main-content" tabindex="-1"')
   },

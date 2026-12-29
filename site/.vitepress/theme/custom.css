@@ -756,5 +756,6 @@ body::after {
   .VPNavBarTitle .title::after{font-size:13px}
 }
 
-/* v2.3 · VitePress 跳过链接（聚焦时可见）也统一 13px */
-html body a.VPSkipLink { font-size: 13px; }
+/* v2.3 · VitePress 自带跳过链接与核心 .dc-skip-link（跳到正文）重复：
+   保留 SSR 原样 DOM 防 hydration mismatch，仅视觉隐藏，键盘/读屏统一走核心跳过链接 */
+html body a.VPSkipLink { display: none; }
