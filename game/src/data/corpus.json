@@ -24900,8 +24900,8 @@
   ],
   "history": {
     "since": "2026-10-19",
-    "through": "2026-12-29",
-    "added": 5,
+    "through": "2026-12-31",
+    "added": 2,
     "days": [
       {
         "day": "2026-10-19",
@@ -25190,6 +25190,14 @@
       {
         "day": "2026-12-29",
         "id": "sanguo-qimen"
+      },
+      {
+        "day": "2026-12-30",
+        "id": "yilun-wanyue"
+      },
+      {
+        "day": "2026-12-31",
+        "id": "shangxia-xianglian"
       }
     ],
     "ghosts": {}
